@@ -27,6 +27,11 @@ Open an `.osexp` file in OpenSesame. The item `READ_ME` in the experiment explai
 - The Turkish versions are translations and will be tried out in a pilot study.
 - The experiments were tested with simulated participants on macOS. Check timing on your own computer before you collect data.
 
+## Credits
+
+Project, choice of experiments, design decisions and checks: Fatih Selçuk.
+The experiment files, translations and documentation were made with the help of Claude (Anthropic), an AI assistant.
+
 ## Licence
 
 Copyright (c) 2026 Fatih Selçuk. Licensed under [CC BY 4.0](LICENSE): you may share and adapt the experiments if you give credit. Some words and programs come from other sources and keep their own licence, see [THIRD_PARTY.md](THIRD_PARTY.md). Please also cite the articles in `References.txt`.
