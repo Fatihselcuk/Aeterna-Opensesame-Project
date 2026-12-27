@@ -1,0 +1,3 @@
+Hasegawa, A., Matsumoto, N., Yamashita, Y., Tanaka, K., Kawaguchi, J., & Yamamoto, T. (2021). Do shorter inter-stimulus intervals in the go/no-go task enable better assessment of response inhibition? Scandinavian Journal of Psychology, 62(2), 118-124. https://doi.org/10.1111/sjop.12679
+Wessel, J. R. (2018). Prepotent motor activity and inhibitory control demands in different variants of the go/no-go paradigm. Psychophysiology, 55(3), e12871. https://doi.org/10.1111/psyp.12871
+Verbruggen, F., & Logan, G. D. (2008). Automatic and controlled response inhibition: Associative learning in the go/no-go and stop-signal paradigms. Journal of Experimental Psychology: General, 137(4), 649-672. https://doi.org/10.1037/a0013170

@@ -1,0 +1,5 @@
+Schneider, D. W., & Logan, G. D. (2011). Task-switching performance with 1:1 and 2:1 cue–task mappings: Not so different after all. Journal of Experimental Psychology: Learning, Memory, and Cognition, 37(2), 405–415. https://doi.org/10.1037/a0021967
+Rogers, R. D., & Monsell, S. (1995). Costs of a predictable switch between simple cognitive tasks. Journal of Experimental Psychology: General, 124(2), 207–231. https://doi.org/10.1037/0096-3445.124.2.207
+Monsell, S. (2003). Task switching. Trends in Cognitive Sciences, 7(3), 134–140. https://doi.org/10.1016/S1364-6613(03)00028-7
+Logan, G. D., & Bundesen, C. (2003). Clever homunculus: Is there an endogenous act of control in the explicit task-cuing procedure? Journal of Experimental Psychology: Human Perception and Performance, 29(3), 575–599. https://doi.org/10.1037/0096-1523.29.3.575
+Mayr, U., & Kliegl, R. (2003). Differential effects of cue changes and task changes on task-set selection costs. Journal of Experimental Psychology: Learning, Memory, and Cognition, 29(3), 362–372. https://doi.org/10.1037/0278-7393.29.3.362

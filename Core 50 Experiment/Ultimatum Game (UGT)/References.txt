@@ -1,0 +1,6 @@
+Güth, W., Schmittberger, R., & Schwarze, B. (1982). An experimental analysis of ultimatum bargaining. Journal of Economic Behavior & Organization, 3(4), 367-388. https://doi.org/10.1016/0167-2681(82)90011-7
+Harlé, K. M., & Sanfey, A. G. (2010). Effects of approach and withdrawal motivation on interactive economic decisions. Cognition and Emotion, 24(8), 1456-1465. https://doi.org/10.1080/02699930903510220
+Kirk, U., Downar, J., & Montague, P. R. (2011). Interoception drives increased rational decision-making in meditators playing the Ultimatum Game. Frontiers in Neuroscience, 5, 49. https://doi.org/10.3389/fnins.2011.00049
+Kubota, J. T., Li, J., Bar-David, E., Banaji, M. R., & Phelps, E. A. (2013). The price of racial bias: Intergroup negotiations in the Ultimatum Game. Psychological Science, 24(12), 2498-2504. https://doi.org/10.1177/0956797613496435
+Sanfey, A. G., Rilling, J. K., Aronson, J. A., Nystrom, L. E., & Cohen, J. D. (2003). The neural basis of economic decision-making in the Ultimatum Game. Science, 300(5626), 1755-1758. https://doi.org/10.1126/science.1082976
+Selçuk, F. (2026). CogArchive: SOC-02 Ultimatum Game Task [OpenSesame paradigm]. Open Science Framework. https://osf.io/eb897

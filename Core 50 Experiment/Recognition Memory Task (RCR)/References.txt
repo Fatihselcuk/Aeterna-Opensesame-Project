@@ -1,0 +1,10 @@
+Material of this English version:
+Scott, G. G., Keitel, A., Becirspahic, M., Yao, B., & Sereno, S. C. (2019). The Glasgow Norms: Ratings of 5,500 words on nine scales. Behavior Research Methods, 51, 1258-1270. https://doi.org/10.3758/s13428-018-1099-3
+Glasgow Norms data file: https://osf.io/42s65 (file GlasgowNorms.xlsx; licence CC BY 4.0). Words were selected from this file; the ratings are unchanged.
+Speer, R. (2022). rspeer/wordfreq: v3.0 (v3.0.2) [Software and data]. Zenodo. https://doi.org/10.5281/zenodo.7199437
+The zipf values are English word frequencies from wordfreq 3.1.1 (data licence CC BY-SA 4.0).
+
+References of the original version:
+Kapucu, A., Kılıç, A., Özkılıç, Y., & Sarıbaz, B. (2021). Turkish emotional word norms for arousal, valence, and discrete emotion categories. Psychological Reports, 124(1), 188-209. https://doi.org/10.1177/0033294118814722
+Spanton, R. W., & Berry, C. J. (2020). The unequal variance signal-detection model of recognition memory: Investigating the encoding variability hypothesis. Quarterly Journal of Experimental Psychology, 73(8), 1242-1260. https://doi.org/10.1177/1747021820906117
+Yonelinas, A. P. (1994). Receiver-operating characteristics in recognition memory: Evidence for a dual-process model. Journal of Experimental Psychology: Learning, Memory, and Cognition, 20(6), 1341-1354. https://doi.org/10.1037/0278-7393.20.6.1341

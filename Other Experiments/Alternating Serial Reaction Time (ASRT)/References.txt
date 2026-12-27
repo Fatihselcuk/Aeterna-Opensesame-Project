@@ -1,0 +1,5 @@
+Nemeth, D., Janacsek, K., Londe, Z., Ullman, M. T., Howard, D. V., & Howard, J. H. (2010). Sleep has no critical role in implicit motor sequence learning in young and old adults. Experimental Brain Research, 201(2), 351-358. https://doi.org/10.1007/s00221-009-2024-x
+Janacsek, K., Fiser, J., & Nemeth, D. (2012). The best time to acquire new skills: Age-related differences in implicit sequence learning across the human lifespan. Developmental Science, 15(4), 496-505. https://doi.org/10.1111/j.1467-7687.2012.01150.x
+Szegedi-Hallgató, E., Janacsek, K., & Nemeth, D. (2019). Different levels of statistical learning: Hidden potentials of sequence learning tasks. PLOS ONE, 14(9), e0221966. https://doi.org/10.1371/journal.pone.0221966
+Howard, J. H., Jr., & Howard, D. V. (1997). Age differences in implicit learning of higher order dependencies in serial patterns. Psychology and Aging, 12(4), 634-656. https://doi.org/10.1037/0882-7974.12.4.634
+Song, S., Howard, J. H., & Howard, D. V. (2007). Implicit probabilistic sequence learning is independent of explicit awareness. Learning & Memory, 14(3), 167-176. https://doi.org/10.1101/lm.437407

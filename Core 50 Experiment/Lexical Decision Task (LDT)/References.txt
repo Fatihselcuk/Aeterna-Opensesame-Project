@@ -1,0 +1,13 @@
+Material of this English version:
+Scott, G. G., Keitel, A., Becirspahic, M., Yao, B., & Sereno, S. C. (2019). The Glasgow Norms: Ratings of 5,500 words on nine scales. Behavior Research Methods, 51, 1258-1270. https://doi.org/10.3758/s13428-018-1099-3
+Glasgow Norms data file: https://osf.io/42s65 (file GlasgowNorms.xlsx; licence CC BY 4.0). Words were selected from this file; the ratings are unchanged.
+Buchanan, E. M., et al. (2026). Measuring the semantic priming effect across many languages. Nature Human Behaviour, 10(1), 182-201. https://doi.org/10.1038/s41562-025-02254-x
+SPAML materials: https://github.com/SemanticPriming/SPAML, archived at https://doi.org/10.5281/zenodo.10888833 (licence CC BY 4.0; repository licence MIT, Copyright 2019 Dr. Erin M. Buchanan). The nonwords were selected from these materials without changes.
+The zipf values are English word frequencies from wordfreq 3.1.1 (data licence CC BY-SA 4.0).
+
+References of the original version:
+Keuleers, E., Lacey, P., Rastle, K., & Brysbaert, M. (2012). The British Lexicon Project: Lexical decision data for 28,730 monosyllabic and disyllabic English words. Behavior Research Methods, 44(1), 287-304. https://doi.org/10.3758/s13428-011-0118-4
+Keuleers, E., & Brysbaert, M. (2010). Wuggy: A multilingual pseudoword generator. Behavior Research Methods, 42(3), 627-633. https://doi.org/10.3758/BRM.42.3.627
+Kapucu, A., Kılıç, A., Özkılıç, Y., & Sarıbaz, B. (2021). Turkish emotional word norms for arousal, valence, and discrete emotion categories. Psychological Reports, 124(1), 188-209. https://doi.org/10.1177/0033294118814722
+Speer, R. (2022). rspeer/wordfreq: v3.0 (v3.0.2) [Software and data]. Zenodo. https://doi.org/10.5281/zenodo.7199437
+Forster, K. I., & Chambers, S. M. (1973). Lexical access and naming time. Journal of Verbal Learning and Verbal Behavior, 12(6), 627-635. https://doi.org/10.1016/S0022-5371(73)80042-8

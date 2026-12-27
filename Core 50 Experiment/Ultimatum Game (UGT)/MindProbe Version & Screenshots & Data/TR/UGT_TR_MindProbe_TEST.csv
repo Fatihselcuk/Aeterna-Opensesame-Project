@@ -1,0 +1,17 @@
+﻿abs_trial_num,accepted,block,block_label,condition,correct,decision,earned_proposer,earned_self,fairness,fixation_duration,iti_duration,offer_percent,offer_proposer,offer_self,phase,proposer_id,response,response_time,subject_nr,trial
+1,1,1,block1,extreme_unfair,NA,accept,90,10,extreme_unfair,2269,3067,10,90,10,main,868,f,961,1945301,1
+2,1,1,block1,unfair,NA,accept,70,30,unfair,3483,4388,30,70,30,main,613,f,783,1945301,2
+3,0,1,block1,fair,NA,reject,0,0,fair,3901,4634,50,50,50,main,140,j,736,1945301,3
+4,1,1,block1,unfair,NA,accept,70,30,unfair,2562,3902,30,70,30,main,410,f,931,1945301,4
+5,1,1,block1,very_unfair,NA,accept,80,20,very_unfair,3634,4850,20,80,20,main,772,f,701,1945301,5
+6,0,1,block1,fair,NA,reject,0,0,fair,2277,1785,50,50,50,main,323,j,712,1945301,6
+7,1,1,block1,very_unfair,NA,accept,80,20,very_unfair,3212,4780,20,80,20,main,120,f,732,1945301,7
+8,0,1,block1,slightly_unfair,NA,reject,0,0,slightly_unfair,3346,4474,40,60,40,main,541,j,813,1945301,8
+9,1,2,block2,unfair,NA,accept,70,30,unfair,3465,4485,30,70,30,main,258,f,1083,1945301,9
+10,1,2,block2,slightly_unfair,NA,accept,60,40,slightly_unfair,3393,2643,40,60,40,main,347,f,685,1945301,10
+11,0,2,block2,fair,NA,reject,0,0,fair,3281,3058,50,50,50,main,520,j,600,1945301,11
+12,0,2,block2,extreme_unfair,NA,reject,0,0,extreme_unfair,3353,2951,10,90,10,main,539,j,887,1945301,12
+13,1,2,block2,fair,NA,accept,50,50,fair,2840,4185,50,50,50,main,186,f,640,1945301,13
+14,1,2,block2,unfair,NA,accept,70,30,unfair,3796,1523,30,70,30,main,486,f,1049,1945301,14
+15,1,2,block2,very_unfair,NA,accept,80,20,very_unfair,3923,2210,20,80,20,main,106,f,974,1945301,15
+16,0,2,block2,very_unfair,NA,reject,0,0,very_unfair,3470,4682,20,80,20,main,491,j,1064,1945301,16

@@ -1,0 +1,8 @@
+Material of this English version:
+Scott, G. G., Keitel, A., Becirspahic, M., Yao, B., & Sereno, S. C. (2019). The Glasgow Norms: Ratings of 5,500 words on nine scales. Behavior Research Methods, 51, 1258-1270. https://doi.org/10.3758/s13428-018-1099-3
+Glasgow Norms data file: https://osf.io/42s65 (file GlasgowNorms.xlsx; licence CC BY 4.0). Words were selected from this file; the ratings are unchanged.
+Speer, R. (2022). rspeer/wordfreq: v3.0 (v3.0.2) [Software and data]. Zenodo. https://doi.org/10.5281/zenodo.7199437
+The zipf values are English word frequencies from wordfreq 3.1.1 (data licence CC BY-SA 4.0).
+
+References of the original version:
+Fazio, R. H., Sanbonmatsu, D. M., Powell, M. C., & Kardes, F. R. (1986). On the automatic activation of attitudes. Journal of Personality and Social Psychology, 50(2), 229–238. https://doi.org/10.1037/0022-3514.50.2.229

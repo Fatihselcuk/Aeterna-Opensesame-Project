@@ -1,0 +1,26 @@
+﻿block,condition,correct,correct_response,crowd_emotion,datetime,different_key,display_type,face_1,face_2,face_3,face_4,faces_duration,opensesame_version,phase,response,response_time,same_key,subject_nr,target_emotion,target_position,timed_out,trial,trial_in_block
+0,different_angry_in_neutral,0,z,neutral,Sun Dec 27 2026 01:35:14 GMT+0300 (Türkiye Standart Saati),z,different,angry,neutral,neutral,neutral,824,2.2.9,practice,None,2800,/,0,angry,1,1,1,1
+0,different_angry_in_neutral,1,z,neutral,Sun Dec 27 2026 01:35:14 GMT+0300 (Türkiye Standart Saati),z,different,neutral,neutral,angry,neutral,799,2.2.9,practice,z,722,/,0,angry,3,0,2,2
+0,different_happy_in_angry,1,z,angry,Sun Dec 27 2026 01:35:14 GMT+0300 (Türkiye Standart Saati),z,different,happy,angry,angry,angry,804,2.2.9,practice,z,902,/,0,happy,1,0,3,3
+0,same_angry,1,/,angry,Sun Dec 27 2026 01:35:14 GMT+0300 (Türkiye Standart Saati),z,same,angry,angry,angry,angry,800,2.2.9,practice,/,749,/,0,none,0,0,4,4
+0,different_happy_in_angry,1,z,angry,Sun Dec 27 2026 01:35:14 GMT+0300 (Türkiye Standart Saati),z,different,angry,angry,angry,happy,799,2.2.9,practice,z,590,/,0,happy,4,0,5,5
+0,same_neutral,1,/,neutral,Sun Dec 27 2026 01:35:14 GMT+0300 (Türkiye Standart Saati),z,same,neutral,neutral,neutral,neutral,801,2.2.9,practice,/,650,/,0,none,0,0,6,6
+0,different_happy_in_angry,1,z,angry,Sun Dec 27 2026 01:35:14 GMT+0300 (Türkiye Standart Saati),z,different,angry,angry,angry,happy,800,2.2.9,practice,z,1661,/,0,happy,4,0,7,7
+0,same_neutral,1,/,neutral,Sun Dec 27 2026 01:35:14 GMT+0300 (Türkiye Standart Saati),z,same,neutral,neutral,neutral,neutral,800,2.2.9,practice,/,1722,/,0,none,0,0,8,8
+0,different_angry_in_happy,1,z,happy,Sun Dec 27 2026 01:35:14 GMT+0300 (Türkiye Standart Saati),z,different,happy,angry,happy,happy,802,2.2.9,practice,z,618,/,0,angry,2,0,9,9
+0,same_neutral,1,/,neutral,Sun Dec 27 2026 01:35:14 GMT+0300 (Türkiye Standart Saati),z,same,neutral,neutral,neutral,neutral,801,2.2.9,practice,/,1916,/,0,none,0,0,10,10
+0,same_happy,1,/,happy,Sun Dec 27 2026 01:35:14 GMT+0300 (Türkiye Standart Saati),z,same,happy,happy,happy,happy,800,2.2.9,practice,/,422,/,0,none,0,0,11,11
+0,different_happy_in_neutral,1,z,neutral,Sun Dec 27 2026 01:35:14 GMT+0300 (Türkiye Standart Saati),z,different,neutral,neutral,neutral,happy,801,2.2.9,practice,z,670,/,0,happy,4,0,12,12
+0,different_angry_in_happy,1,z,happy,Sun Dec 27 2026 01:35:14 GMT+0300 (Türkiye Standart Saati),z,different,happy,happy,angry,happy,800,2.2.9,practice,z,713,/,0,angry,3,0,13,13
+0,different_happy_in_neutral,1,z,neutral,Sun Dec 27 2026 01:35:14 GMT+0300 (Türkiye Standart Saati),z,different,happy,neutral,neutral,neutral,799,2.2.9,practice,z,560,/,0,happy,1,0,14,14
+0,same_angry,0,/,angry,Sun Dec 27 2026 01:35:14 GMT+0300 (Türkiye Standart Saati),z,same,angry,angry,angry,angry,800,2.2.9,practice,z,465,/,0,none,0,0,15,15
+0,same_neutral,1,/,neutral,Sun Dec 27 2026 01:35:14 GMT+0300 (Türkiye Standart Saati),z,same,neutral,neutral,neutral,neutral,800,2.2.9,practice,/,676,/,0,none,0,0,16,16
+0,same_happy,1,/,happy,Sun Dec 27 2026 01:35:14 GMT+0300 (Türkiye Standart Saati),z,same,happy,happy,happy,happy,800,2.2.9,practice,/,644,/,0,none,0,0,17,17
+0,different_angry_in_neutral,1,z,neutral,Sun Dec 27 2026 01:35:14 GMT+0300 (Türkiye Standart Saati),z,different,neutral,neutral,neutral,angry,799,2.2.9,practice,z,615,/,0,angry,4,0,18,18
+0,different_angry_in_happy,1,z,happy,Sun Dec 27 2026 01:35:14 GMT+0300 (Türkiye Standart Saati),z,different,happy,angry,happy,happy,800,2.2.9,practice,z,1682,/,0,angry,2,0,19,19
+0,different_happy_in_neutral,0,z,neutral,Sun Dec 27 2026 01:35:14 GMT+0300 (Türkiye Standart Saati),z,different,neutral,neutral,happy,neutral,800,2.2.9,practice,None,2800,/,0,happy,3,1,20,20
+0,different_angry_in_happy,1,z,happy,Sun Dec 27 2026 01:35:14 GMT+0300 (Türkiye Standart Saati),z,different,happy,happy,happy,angry,800,2.2.9,practice,z,1471,/,0,angry,4,0,21,21
+0,different_angry_in_happy,1,z,happy,Sun Dec 27 2026 01:35:14 GMT+0300 (Türkiye Standart Saati),z,different,angry,happy,happy,happy,800,2.2.9,practice,z,716,/,0,angry,1,0,22,22
+0,same_happy,0,/,happy,Sun Dec 27 2026 01:35:14 GMT+0300 (Türkiye Standart Saati),z,same,happy,happy,happy,happy,799,2.2.9,practice,z,760,/,0,none,0,0,23,23
+0,different_angry_in_neutral,1,z,neutral,Sun Dec 27 2026 01:35:14 GMT+0300 (Türkiye Standart Saati),z,different,neutral,angry,neutral,neutral,801,2.2.9,practice,z,1044,/,0,angry,2,0,24,24
+0,same_angry,1,/,angry,Sun Dec 27 2026 01:35:14 GMT+0300 (Türkiye Standart Saati),z,same,angry,angry,angry,angry,800,2.2.9,practice,/,722,/,0,none,0,0,25,25

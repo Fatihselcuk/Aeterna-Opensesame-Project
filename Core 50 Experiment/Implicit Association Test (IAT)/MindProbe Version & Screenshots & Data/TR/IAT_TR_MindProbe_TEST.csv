@@ -1,0 +1,191 @@
+﻿block,block_type,category,category_type,condition,congruent_first,consecutive_timeouts,correct,correct_response,counterbalance,error_count,left_label,phase,prep_ms,response,response_time,right_label,rt_correct,stimulus,subject_nr,t_blank,t_stimulus,timed_out,trial,trial_in_block
+1,target,Böcek,target,target,0,0,1,k,2,0,Çiçek,practice,NA,k,434,Böcek,434,hamamböceği,1945286,6615,6153,0,1,1
+1,target,Böcek,target,target,0,0,1,k,2,0,Çiçek,practice,5,k,461,Böcek,461,pire,1945286,7384,6893,0,2,2
+1,target,Böcek,target,target,0,0,1,k,2,0,Çiçek,practice,4,k,548,Böcek,548,karınca,1945286,8192,7634,0,3,3
+1,target,Çiçek,target,target,0,0,1,d,2,0,Çiçek,practice,7,d,581,Böcek,581,papatya,1945286,9025,8441,0,4,4
+1,target,Çiçek,target,target,0,0,1,d,2,0,Çiçek,practice,7,d,469,Böcek,469,menekşe,1945286,9753,9277,0,5,5
+1,target,Böcek,target,target,0,0,1,k,2,0,Çiçek,practice,7,k,542,Böcek,542,sivrisinek,1945286,10544,10001,0,6,6
+1,target,Çiçek,target,target,0,0,1,d,2,0,Çiçek,practice,7,d,426,Böcek,426,karanfil,1945286,11225,10792,0,7,7
+1,target,Çiçek,target,target,0,0,1,d,2,0,Çiçek,practice,7,d,380,Böcek,380,zambak,1945286,11859,11475,0,8,8
+1,target,Çiçek,target,target,0,0,1,d,2,0,Çiçek,practice,7,d,417,Böcek,417,lale,1945286,12534,12109,0,9,9
+1,target,Böcek,target,target,0,0,1,k,2,0,Çiçek,practice,6,k,371,Böcek,371,örümcek,1945286,13159,12783,0,10,10
+1,target,Böcek,target,target,0,0,1,k,2,0,Çiçek,practice,7,k,337,Böcek,337,karınca,1945286,13750,13410,0,11,11
+1,target,Böcek,target,target,0,0,1,k,2,0,Çiçek,practice,7,k,414,Böcek,414,sivrisinek,1945286,14418,14000,0,12,12
+1,target,Böcek,target,target,0,0,1,k,2,0,Çiçek,practice,8,k,488,Böcek,488,pire,1945286,15159,14666,0,13,13
+1,target,Çiçek,target,target,0,0,1,d,2,0,Çiçek,practice,7,d,474,Böcek,474,menekşe,1945286,15884,15408,0,14,14
+1,target,Çiçek,target,target,0,0,1,d,2,0,Çiçek,practice,7,d,366,Böcek,366,papatya,1945286,16500,16133,0,15,15
+1,target,Böcek,target,target,0,0,1,k,2,0,Çiçek,practice,7,k,413,Böcek,413,hamamböceği,1945286,17167,16750,0,16,16
+1,target,Çiçek,target,target,0,0,1,d,2,0,Çiçek,practice,7,d,432,Böcek,432,lale,1945286,17859,17417,0,17,17
+1,target,Çiçek,target,target,0,0,1,d,2,0,Çiçek,practice,6,d,346,Böcek,346,karanfil,1945286,18460,18108,0,18,18
+1,target,Çiçek,target,target,0,0,1,d,2,0,Çiçek,practice,6,d,590,Böcek,590,zambak,1945286,19302,18708,0,19,19
+1,target,Böcek,target,target,0,0,1,k,2,0,Çiçek,practice,7,k,589,Böcek,589,örümcek,1945286,20142,19550,0,20,20
+2,attribute,Kötü,attribute,attribute,0,0,1,d,2,0,Kötü,practice,NA,d,453,İyi,453,ölüm,1945286,23484,23025,0,21,1
+2,attribute,Kötü,attribute,attribute,0,0,1,d,2,0,Kötü,practice,7,d,548,İyi,548,trajedi,1945286,24293,23735,0,22,2
+2,attribute,İyi,attribute,attribute,0,0,1,k,2,0,Kötü,practice,8,k,620,İyi,620,barış,1945286,25167,24543,0,23,3
+2,attribute,Kötü,attribute,attribute,0,0,1,d,2,0,Kötü,practice,7,d,482,İyi,482,hapis,1945286,25900,25417,0,24,4
+2,attribute,İyi,attribute,attribute,0,0,1,k,2,0,Kötü,practice,7,k,576,İyi,576,tatil,1945286,26734,26150,0,25,5
+2,attribute,Kötü,attribute,attribute,0,0,1,d,2,0,Kötü,practice,6,d,588,İyi,588,cinayet,1945286,27577,26983,0,26,6
+2,attribute,İyi,attribute,attribute,0,0,1,k,2,0,Kötü,practice,7,k,437,İyi,437,dost,1945286,28267,27825,0,27,7
+2,attribute,Kötü,attribute,attribute,0,0,1,d,2,0,Kötü,practice,8,d,593,İyi,593,kaza,1945286,29117,28517,0,28,8
+2,attribute,İyi,attribute,attribute,0,0,1,k,2,0,Kötü,practice,7,k,578,İyi,578,sevgi,1945286,29950,29368,0,29,9
+2,attribute,İyi,attribute,attribute,0,0,1,k,2,0,Kötü,practice,7,k,418,İyi,418,gökkuşağı,1945286,30625,30200,0,30,10
+2,attribute,İyi,attribute,attribute,0,0,1,k,2,0,Kötü,practice,8,k,439,İyi,439,tatil,1945286,31317,30875,0,31,11
+2,attribute,Kötü,attribute,attribute,0,0,1,d,2,0,Kötü,practice,6,d,518,İyi,518,kaza,1945286,32092,31568,0,32,12
+2,attribute,İyi,attribute,attribute,0,0,1,k,2,0,Kötü,practice,6,k,397,İyi,397,sevgi,1945286,32742,32342,0,33,13
+2,attribute,İyi,attribute,attribute,0,0,1,k,2,0,Kötü,practice,6,k,484,İyi,484,barış,1945286,33476,32991,0,34,14
+2,attribute,Kötü,attribute,attribute,0,0,1,d,2,0,Kötü,practice,7,d,384,İyi,384,cinayet,1945286,34117,33726,0,35,15
+2,attribute,Kötü,attribute,attribute,0,0,1,d,2,0,Kötü,practice,7,d,556,İyi,556,ölüm,1945286,34926,34366,0,36,16
+2,attribute,İyi,attribute,attribute,0,0,1,k,2,0,Kötü,practice,7,k,623,İyi,623,dost,1945286,35802,35175,0,37,17
+2,attribute,Kötü,attribute,attribute,0,0,1,d,2,0,Kötü,practice,7,d,497,İyi,497,trajedi,1945286,36559,36052,0,38,18
+2,attribute,İyi,attribute,attribute,0,0,1,k,2,0,Kötü,practice,6,k,426,İyi,426,gökkuşağı,1945286,37242,36808,0,39,19
+2,attribute,Kötü,attribute,attribute,0,0,1,d,2,0,Kötü,practice,7,d,560,İyi,560,hapis,1945286,38059,37494,0,40,20
+3,combined,Böcek,target,incongruent,0,0,1,k,2,0,Çiçek / Kötü,main,NA,k,466,Böcek / İyi,466,karınca,1945286,41217,40744,0,1,1
+3,combined,Kötü,attribute,incongruent,0,0,1,d,2,0,Çiçek / Kötü,main,10,d,575,Böcek / İyi,575,ölüm,1945286,42043,41467,0,2,2
+3,combined,Çiçek,target,incongruent,0,0,1,d,2,0,Çiçek / Kötü,main,11,d,478,Böcek / İyi,478,karanfil,1945286,42776,42293,0,3,3
+3,combined,İyi,attribute,incongruent,0,0,1,k,2,0,Çiçek / Kötü,main,10,k,390,Böcek / İyi,390,tatil,1945286,43417,43025,0,4,4
+3,combined,Böcek,target,incongruent,0,0,1,k,2,0,Çiçek / Kötü,main,10,k,459,Böcek / İyi,459,hamamböceği,1945286,44134,43667,0,5,5
+3,combined,İyi,attribute,incongruent,0,0,1,k,2,0,Çiçek / Kötü,main,9,k,417,Böcek / İyi,417,sevgi,1945286,44809,44385,0,6,6
+3,combined,Çiçek,target,incongruent,0,0,1,d,2,0,Çiçek / Kötü,main,9,d,525,Böcek / İyi,525,zambak,1945286,45584,45058,0,7,7
+3,combined,İyi,attribute,incongruent,0,0,1,k,2,0,Çiçek / Kötü,main,9,k,518,Böcek / İyi,518,barış,1945286,46359,45836,0,8,8
+3,combined,Böcek,target,incongruent,0,0,1,k,2,0,Çiçek / Kötü,main,12,k,536,Böcek / İyi,536,sivrisinek,1945286,47153,46610,0,9,9
+3,combined,Kötü,attribute,incongruent,0,0,1,d,2,0,Çiçek / Kötü,main,9,d,424,Böcek / İyi,424,cinayet,1945286,47836,47402,0,10,10
+3,combined,Böcek,target,incongruent,0,0,1,k,2,0,Çiçek / Kötü,main,9,k,450,Böcek / İyi,450,pire,1945286,48542,48084,0,11,11
+3,combined,Kötü,attribute,incongruent,0,0,1,d,2,0,Çiçek / Kötü,main,9,d,623,Böcek / İyi,623,trajedi,1945286,49417,48792,0,12,12
+3,combined,Çiçek,target,incongruent,0,0,1,d,2,0,Çiçek / Kötü,main,10,d,547,Böcek / İyi,547,menekşe,1945286,50217,49667,0,13,13
+3,combined,İyi,attribute,incongruent,0,0,1,k,2,0,Çiçek / Kötü,main,8,k,575,Böcek / İyi,575,dost,1945286,51043,50467,0,14,14
+3,combined,Çiçek,target,incongruent,0,0,1,d,2,0,Çiçek / Kötü,main,10,d,586,Böcek / İyi,586,papatya,1945286,51884,51292,0,15,15
+3,combined,Kötü,attribute,incongruent,0,0,1,d,2,0,Çiçek / Kötü,main,8,d,573,Böcek / İyi,573,kaza,1945286,52709,52134,0,16,16
+3,combined,Böcek,target,incongruent,0,0,1,k,2,0,Çiçek / Kötü,main,8,k,373,Böcek / İyi,373,örümcek,1945286,53336,52958,0,17,17
+3,combined,Kötü,attribute,incongruent,0,0,1,d,2,0,Çiçek / Kötü,main,9,d,451,Böcek / İyi,451,hapis,1945286,54043,53583,0,18,18
+3,combined,Çiçek,target,incongruent,0,0,1,d,2,0,Çiçek / Kötü,main,9,d,606,Böcek / İyi,606,lale,1945286,54901,54292,0,19,19
+3,combined,İyi,attribute,incongruent,0,0,1,k,2,0,Çiçek / Kötü,main,10,k,472,Böcek / İyi,472,gökkuşağı,1945286,55625,55150,0,20,20
+4,combined,Böcek,target,incongruent,0,0,1,k,2,0,Çiçek / Kötü,main,NA,k,379,Böcek / İyi,379,pire,1945286,59109,58728,0,21,1
+4,combined,İyi,attribute,incongruent,0,0,1,k,2,0,Çiçek / Kötü,main,9,k,458,Böcek / İyi,458,sevgi,1945286,59819,59360,0,22,2
+4,combined,Böcek,target,incongruent,0,0,1,k,2,0,Çiçek / Kötü,main,9,k,507,Böcek / İyi,507,karınca,1945286,60575,60067,0,23,3
+4,combined,Kötü,attribute,incongruent,0,0,1,d,2,0,Çiçek / Kötü,main,11,d,469,Böcek / İyi,469,kaza,1945286,61301,60825,0,24,4
+4,combined,Çiçek,target,incongruent,0,0,1,d,2,0,Çiçek / Kötü,main,8,d,573,Böcek / İyi,573,lale,1945286,62125,61550,0,25,5
+4,combined,Kötü,attribute,incongruent,0,0,1,d,2,0,Çiçek / Kötü,main,11,d,335,Böcek / İyi,335,hapis,1945286,62719,62375,0,26,6
+4,combined,Böcek,target,incongruent,0,0,1,k,2,0,Çiçek / Kötü,main,8,k,365,Böcek / İyi,365,örümcek,1945286,63334,62966,0,27,7
+4,combined,Kötü,attribute,incongruent,0,0,1,d,2,0,Çiçek / Kötü,main,10,d,508,Böcek / İyi,508,trajedi,1945286,64092,63583,0,28,8
+4,combined,Çiçek,target,incongruent,0,0,1,d,2,0,Çiçek / Kötü,main,9,d,565,Böcek / İyi,565,menekşe,1945286,64911,64342,0,29,9
+4,combined,İyi,attribute,incongruent,0,0,1,k,2,0,Çiçek / Kötü,main,10,k,360,Böcek / İyi,360,tatil,1945286,65526,65159,0,30,10
+4,combined,Çiçek,target,incongruent,0,0,1,d,2,0,Çiçek / Kötü,main,13,d,522,Böcek / İyi,522,karanfil,1945286,66302,65777,0,31,11
+4,combined,Kötü,attribute,incongruent,0,0,1,d,2,0,Çiçek / Kötü,main,9,d,404,Böcek / İyi,404,ölüm,1945286,66959,66550,0,32,12
+4,combined,Çiçek,target,incongruent,0,0,1,d,2,0,Çiçek / Kötü,main,9,d,562,Böcek / İyi,562,zambak,1945286,67777,67208,0,33,13
+4,combined,İyi,attribute,incongruent,0,0,1,k,2,0,Çiçek / Kötü,main,9,k,541,Böcek / İyi,541,barış,1945286,68575,68025,0,34,14
+4,combined,Çiçek,target,incongruent,0,0,1,d,2,0,Çiçek / Kötü,main,11,d,432,Böcek / İyi,432,papatya,1945286,69259,68826,0,35,15
+4,combined,Kötü,attribute,incongruent,0,0,1,d,2,0,Çiçek / Kötü,main,8,d,531,Böcek / İyi,531,cinayet,1945286,70042,69508,0,36,16
+4,combined,Böcek,target,incongruent,0,0,1,k,2,0,Çiçek / Kötü,main,10,k,432,Böcek / İyi,432,hamamböceği,1945286,70736,70294,0,37,17
+4,combined,İyi,attribute,incongruent,0,0,1,k,2,0,Çiçek / Kötü,main,8,k,533,Böcek / İyi,533,gökkuşağı,1945286,71526,70985,0,38,18
+4,combined,Böcek,target,incongruent,0,0,1,k,2,0,Çiçek / Kötü,main,10,k,559,Böcek / İyi,559,sivrisinek,1945286,72342,71775,0,39,19
+4,combined,İyi,attribute,incongruent,0,0,1,k,2,0,Çiçek / Kötü,main,9,k,563,Böcek / İyi,563,dost,1945286,73160,72592,0,40,20
+4,combined,Çiçek,target,incongruent,0,0,1,d,2,0,Çiçek / Kötü,main,11,d,462,Böcek / İyi,462,papatya,1945286,73876,73409,0,41,21
+4,combined,Kötü,attribute,incongruent,0,0,1,d,2,0,Çiçek / Kötü,main,9,d,462,Böcek / İyi,462,hapis,1945286,74592,74124,0,42,22
+4,combined,Böcek,target,incongruent,0,0,1,k,2,0,Çiçek / Kötü,main,10,k,568,Böcek / İyi,568,hamamböceği,1945286,75418,74842,0,43,23
+4,combined,Kötü,attribute,incongruent,0,0,1,d,2,0,Çiçek / Kötü,main,9,d,523,Böcek / İyi,523,ölüm,1945286,76192,75667,0,44,24
+4,combined,Çiçek,target,incongruent,0,0,0,d,2,2,Çiçek / Kötü,main,14,k,348,Böcek / İyi,1443,karanfil,1945286,77893,76442,0,45,25
+4,combined,İyi,attribute,incongruent,0,0,1,k,2,0,Çiçek / Kötü,main,9,k,432,Böcek / İyi,432,barış,1945286,78576,78142,0,46,26
+4,combined,Böcek,target,incongruent,0,0,1,k,2,0,Çiçek / Kötü,main,9,k,351,Böcek / İyi,351,pire,1945286,79184,78827,0,47,27
+4,combined,İyi,attribute,incongruent,0,0,1,k,2,0,Çiçek / Kötü,main,8,k,426,Böcek / İyi,426,tatil,1945286,79861,79433,0,48,28
+4,combined,Çiçek,target,incongruent,0,0,1,d,2,0,Çiçek / Kötü,main,9,d,522,Böcek / İyi,522,zambak,1945286,80634,80109,0,49,29
+4,combined,İyi,attribute,incongruent,0,0,1,k,2,0,Çiçek / Kötü,main,9,k,385,Böcek / İyi,385,sevgi,1945286,81277,80885,0,50,30
+4,combined,Çiçek,target,incongruent,0,0,1,d,2,0,Çiçek / Kötü,main,9,d,454,Böcek / İyi,454,lale,1945286,81984,81525,0,51,31
+4,combined,Kötü,attribute,incongruent,0,0,1,d,2,0,Çiçek / Kötü,main,9,d,463,Böcek / İyi,463,kaza,1945286,82703,82236,0,52,32
+4,combined,Böcek,target,incongruent,0,0,1,k,2,0,Çiçek / Kötü,main,10,k,473,Böcek / İyi,473,örümcek,1945286,83427,82950,0,53,33
+4,combined,İyi,attribute,incongruent,0,0,1,k,2,0,Çiçek / Kötü,main,9,k,335,Böcek / İyi,335,gökkuşağı,1945286,84017,83675,0,54,34
+4,combined,Çiçek,target,incongruent,0,0,1,d,2,0,Çiçek / Kötü,main,9,d,571,Böcek / İyi,571,menekşe,1945286,84844,84267,0,55,35
+4,combined,İyi,attribute,incongruent,0,0,1,k,2,0,Çiçek / Kötü,main,9,k,583,Böcek / İyi,583,dost,1945286,85684,85092,0,56,36
+4,combined,Böcek,target,incongruent,0,0,1,k,2,0,Çiçek / Kötü,main,10,k,512,Böcek / İyi,512,sivrisinek,1945286,86451,85934,0,57,37
+4,combined,Kötü,attribute,incongruent,0,0,1,d,2,0,Çiçek / Kötü,main,14,d,357,Böcek / İyi,357,cinayet,1945286,87067,86701,0,58,38
+4,combined,Böcek,target,incongruent,0,0,1,k,2,0,Çiçek / Kötü,main,9,k,438,Böcek / İyi,438,karınca,1945286,87759,87317,0,59,39
+4,combined,Kötü,attribute,incongruent,0,0,1,d,2,0,Çiçek / Kötü,main,9,d,569,Böcek / İyi,569,trajedi,1945286,88586,88009,0,60,40
+5,target_reversed,Böcek,target,target_reversed,0,0,1,d,2,0,Böcek,practice,NA,d,497,Çiçek,497,pire,1945286,91734,91234,0,41,1
+5,target_reversed,Böcek,target,target_reversed,0,0,1,d,2,0,Böcek,practice,6,d,407,Çiçek,407,örümcek,1945286,92392,91983,0,42,2
+5,target_reversed,Çiçek,target,target_reversed,0,0,1,k,2,0,Böcek,practice,7,k,604,Çiçek,604,zambak,1945286,93250,92642,0,43,3
+5,target_reversed,Böcek,target,target_reversed,0,0,1,d,2,0,Böcek,practice,7,d,389,Çiçek,389,karınca,1945286,93893,93501,0,44,4
+5,target_reversed,Böcek,target,target_reversed,0,0,1,d,2,0,Böcek,practice,6,d,379,Çiçek,379,hamamböceği,1945286,94526,94144,0,45,5
+5,target_reversed,Böcek,target,target_reversed,0,0,1,d,2,0,Böcek,practice,6,d,491,Çiçek,491,sivrisinek,1945286,95276,94775,0,46,6
+5,target_reversed,Çiçek,target,target_reversed,0,0,1,k,2,0,Böcek,practice,6,k,524,Çiçek,524,papatya,1945286,96053,95526,0,47,7
+5,target_reversed,Çiçek,target,target_reversed,0,0,1,k,2,0,Böcek,practice,6,k,381,Çiçek,381,lale,1945286,96686,96301,0,48,8
+5,target_reversed,Çiçek,target,target_reversed,0,0,1,k,2,0,Böcek,practice,6,k,429,Çiçek,429,menekşe,1945286,97367,96934,0,49,9
+5,target_reversed,Çiçek,target,target_reversed,0,0,1,k,2,0,Böcek,practice,7,k,429,Çiçek,429,karanfil,1945286,98051,97617,0,50,10
+5,target_reversed,Böcek,target,target_reversed,0,0,1,d,2,0,Böcek,practice,6,d,441,Çiçek,441,pire,1945286,98751,98300,0,51,11
+5,target_reversed,Çiçek,target,target_reversed,0,0,1,k,2,0,Böcek,practice,6,k,374,Çiçek,374,karanfil,1945286,99376,99000,0,52,12
+5,target_reversed,Böcek,target,target_reversed,0,0,1,d,2,0,Böcek,practice,6,d,530,Çiçek,530,karınca,1945286,100159,99625,0,53,13
+5,target_reversed,Böcek,target,target_reversed,0,0,1,d,2,0,Böcek,practice,6,d,459,Çiçek,459,örümcek,1945286,100875,100411,0,54,14
+5,target_reversed,Çiçek,target,target_reversed,0,0,1,k,2,0,Böcek,practice,7,k,374,Çiçek,374,zambak,1945286,101501,101125,0,55,15
+5,target_reversed,Çiçek,target,target_reversed,0,0,1,k,2,0,Böcek,practice,6,k,500,Çiçek,500,menekşe,1945286,102259,101750,0,56,16
+5,target_reversed,Çiçek,target,target_reversed,0,0,1,k,2,0,Böcek,practice,6,k,526,Çiçek,526,lale,1945286,103037,102509,0,57,17
+5,target_reversed,Çiçek,target,target_reversed,0,0,1,k,2,0,Böcek,practice,6,k,395,Çiçek,395,papatya,1945286,103686,103284,0,58,18
+5,target_reversed,Böcek,target,target_reversed,0,0,1,d,2,0,Böcek,practice,6,d,485,Çiçek,485,hamamböceği,1945286,104426,103933,0,59,19
+5,target_reversed,Böcek,target,target_reversed,0,0,1,d,2,0,Böcek,practice,6,d,471,Çiçek,471,sivrisinek,1945286,105151,104675,0,60,20
+5,target_reversed,Böcek,target,target_reversed,0,0,1,d,2,0,Böcek,practice,6,d,522,Çiçek,522,pire,1945286,105926,105401,0,61,21
+5,target_reversed,Çiçek,target,target_reversed,0,0,1,k,2,0,Böcek,practice,6,k,374,Çiçek,374,papatya,1945286,106551,106176,0,62,22
+5,target_reversed,Böcek,target,target_reversed,0,0,1,d,2,0,Böcek,practice,6,d,597,Çiçek,597,karınca,1945286,107401,106801,0,63,23
+5,target_reversed,Çiçek,target,target_reversed,0,0,1,k,2,0,Böcek,practice,7,k,396,Çiçek,396,menekşe,1945286,108050,107650,0,64,24
+5,target_reversed,Böcek,target,target_reversed,0,0,1,d,2,0,Böcek,practice,6,d,545,Çiçek,545,sivrisinek,1945286,108851,108301,0,65,25
+5,target_reversed,Çiçek,target,target_reversed,0,0,1,k,2,0,Böcek,practice,6,k,387,Çiçek,387,karanfil,1945286,109494,109100,0,66,26
+5,target_reversed,Çiçek,target,target_reversed,0,0,1,k,2,0,Böcek,practice,6,k,417,Çiçek,417,lale,1945286,110161,109742,0,67,27
+5,target_reversed,Böcek,target,target_reversed,0,0,1,d,2,0,Böcek,practice,7,d,438,Çiçek,438,hamamböceği,1945286,110851,110408,0,68,28
+5,target_reversed,Böcek,target,target_reversed,0,0,1,d,2,0,Böcek,practice,6,d,455,Çiçek,455,örümcek,1945286,111559,111100,0,69,29
+5,target_reversed,Çiçek,target,target_reversed,0,0,1,k,2,0,Böcek,practice,6,k,477,Çiçek,477,zambak,1945286,112293,111809,0,70,30
+6,combined,Çiçek,target,congruent,0,0,1,k,2,0,Böcek / Kötü,main,NA,k,371,Çiçek / İyi,371,karanfil,1945286,115743,115367,0,61,1
+6,combined,İyi,attribute,congruent,0,0,1,k,2,0,Böcek / Kötü,main,10,k,506,Çiçek / İyi,506,gökkuşağı,1945286,116501,115993,0,62,2
+6,combined,Çiçek,target,congruent,0,0,1,k,2,0,Böcek / Kötü,main,8,k,517,Çiçek / İyi,517,menekşe,1945286,117270,116750,0,63,3
+6,combined,Kötü,attribute,congruent,0,0,1,d,2,0,Böcek / Kötü,main,9,d,607,Çiçek / İyi,607,kaza,1945286,118134,117519,0,64,4
+6,combined,Böcek,target,congruent,0,0,1,d,2,0,Böcek / Kötü,main,9,d,434,Çiçek / İyi,434,sivrisinek,1945286,118828,118384,0,65,5
+6,combined,Kötü,attribute,congruent,0,0,1,d,2,0,Böcek / Kötü,main,10,d,349,Çiçek / İyi,349,ölüm,1945286,119434,119077,0,66,6
+6,combined,Böcek,target,congruent,0,0,1,d,2,0,Böcek / Kötü,main,8,d,346,Çiçek / İyi,346,karınca,1945286,120035,119684,0,67,7
+6,combined,İyi,attribute,congruent,0,0,1,k,2,0,Böcek / Kötü,main,9,k,518,Çiçek / İyi,518,dost,1945286,120809,120284,0,68,8
+6,combined,Çiçek,target,congruent,0,0,1,k,2,0,Böcek / Kötü,main,10,k,372,Çiçek / İyi,372,lale,1945286,121434,121059,0,69,9
+6,combined,İyi,attribute,congruent,0,0,1,k,2,0,Böcek / Kötü,main,9,k,352,Çiçek / İyi,352,tatil,1945286,122042,121686,0,70,10
+6,combined,Çiçek,target,congruent,0,0,1,k,2,0,Böcek / Kötü,main,11,k,421,Çiçek / İyi,421,papatya,1945286,122718,122294,0,71,11
+6,combined,Kötü,attribute,congruent,0,0,1,d,2,0,Böcek / Kötü,main,9,d,448,Çiçek / İyi,448,cinayet,1945286,123418,122967,0,72,12
+6,combined,Çiçek,target,congruent,0,0,1,k,2,0,Böcek / Kötü,main,9,k,488,Çiçek / İyi,488,zambak,1945286,124159,123667,0,73,13
+6,combined,Kötü,attribute,congruent,0,0,1,d,2,0,Böcek / Kötü,main,10,d,432,Çiçek / İyi,432,trajedi,1945286,124843,124409,0,74,14
+6,combined,Böcek,target,congruent,0,0,1,d,2,0,Böcek / Kötü,main,9,d,546,Çiçek / İyi,546,pire,1945286,125642,125092,0,75,15
+6,combined,Kötü,attribute,congruent,0,0,1,d,2,0,Böcek / Kötü,main,9,d,538,Çiçek / İyi,538,hapis,1945286,126435,125892,0,76,16
+6,combined,Böcek,target,congruent,0,0,1,d,2,0,Böcek / Kötü,main,10,d,462,Çiçek / İyi,462,hamamböceği,1945286,127151,126684,0,77,17
+6,combined,İyi,attribute,congruent,0,0,1,k,2,0,Böcek / Kötü,main,9,k,530,Çiçek / İyi,530,sevgi,1945286,127934,127400,0,78,18
+6,combined,Böcek,target,congruent,0,0,1,d,2,0,Böcek / Kötü,main,10,d,334,Çiçek / İyi,334,örümcek,1945286,128528,128184,0,79,19
+6,combined,İyi,attribute,congruent,0,0,1,k,2,0,Böcek / Kötü,main,11,k,484,Çiçek / İyi,484,barış,1945286,129268,128778,0,80,20
+7,combined,Çiçek,target,congruent,0,0,1,k,2,0,Böcek / Kötü,main,NA,k,469,Çiçek / İyi,469,papatya,1945286,132459,131986,0,81,1
+7,combined,İyi,attribute,congruent,0,0,1,k,2,0,Böcek / Kötü,main,10,k,552,Çiçek / İyi,552,tatil,1945286,133268,132710,0,82,2
+7,combined,Çiçek,target,congruent,0,0,1,k,2,0,Böcek / Kötü,main,10,k,380,Çiçek / İyi,380,lale,1945286,133901,133519,0,83,3
+7,combined,Kötü,attribute,congruent,0,0,1,d,2,0,Böcek / Kötü,main,9,d,392,Çiçek / İyi,392,hapis,1945286,134551,134150,0,84,4
+7,combined,Böcek,target,congruent,0,0,1,d,2,0,Böcek / Kötü,main,9,d,405,Çiçek / İyi,405,hamamböceği,1945286,135209,134801,0,85,5
+7,combined,Kötü,attribute,congruent,0,0,1,d,2,0,Böcek / Kötü,main,9,d,583,Çiçek / İyi,583,trajedi,1945286,136045,135459,0,86,6
+7,combined,Böcek,target,congruent,0,0,1,d,2,0,Böcek / Kötü,main,9,d,535,Çiçek / İyi,535,örümcek,1945286,136828,136292,0,87,7
+7,combined,İyi,attribute,congruent,0,0,1,k,2,0,Böcek / Kötü,main,9,k,443,Çiçek / İyi,443,gökkuşağı,1945286,137526,137075,0,88,8
+7,combined,Çiçek,target,congruent,0,0,1,k,2,0,Böcek / Kötü,main,11,k,587,Çiçek / İyi,587,karanfil,1945286,138370,137775,0,89,9
+7,combined,İyi,attribute,congruent,0,0,1,k,2,0,Böcek / Kötü,main,10,k,338,Çiçek / İyi,338,sevgi,1945286,138959,138617,0,90,10
+7,combined,Çiçek,target,congruent,0,0,1,k,2,0,Böcek / Kötü,main,14,k,391,Çiçek / İyi,391,zambak,1945286,139602,139208,0,91,11
+7,combined,Kötü,attribute,congruent,0,0,1,d,2,0,Böcek / Kötü,main,9,d,400,Çiçek / İyi,400,kaza,1945286,140259,139850,0,92,12
+7,combined,Çiçek,target,congruent,0,0,1,k,2,0,Böcek / Kötü,main,10,k,575,Çiçek / İyi,575,menekşe,1945286,141092,140511,0,93,13
+7,combined,Kötü,attribute,congruent,0,0,1,d,2,0,Böcek / Kötü,main,9,d,592,Çiçek / İyi,592,ölüm,1945286,141936,141342,0,94,14
+7,combined,Böcek,target,congruent,0,0,1,d,2,0,Böcek / Kötü,main,10,d,578,Çiçek / İyi,578,sivrisinek,1945286,142769,142184,0,95,15
+7,combined,Kötü,attribute,congruent,0,0,1,d,2,0,Böcek / Kötü,main,10,d,563,Çiçek / İyi,563,cinayet,1945286,143584,143019,0,96,16
+7,combined,Böcek,target,congruent,0,0,1,d,2,0,Böcek / Kötü,main,10,d,528,Çiçek / İyi,528,karınca,1945286,144369,143834,0,97,17
+7,combined,İyi,attribute,congruent,0,0,1,k,2,0,Böcek / Kötü,main,10,k,619,Çiçek / İyi,619,barış,1945286,145243,144619,0,98,18
+7,combined,Böcek,target,congruent,0,0,1,d,2,0,Böcek / Kötü,main,9,d,448,Çiçek / İyi,448,pire,1945286,145951,145494,0,99,19
+7,combined,İyi,attribute,congruent,0,0,1,k,2,0,Böcek / Kötü,main,9,k,429,Çiçek / İyi,429,dost,1945286,146636,146201,0,100,20
+7,combined,Çiçek,target,congruent,0,0,1,k,2,0,Böcek / Kötü,main,10,k,601,Çiçek / İyi,601,menekşe,1945286,147495,146885,0,101,21
+7,combined,Kötü,attribute,congruent,0,0,1,d,2,0,Böcek / Kötü,main,10,d,611,Çiçek / İyi,611,kaza,1945286,148361,147744,0,102,22
+7,combined,Çiçek,target,congruent,0,0,1,k,2,0,Böcek / Kötü,main,10,k,544,Çiçek / İyi,544,papatya,1945286,149160,148611,0,103,23
+7,combined,İyi,attribute,congruent,0,0,1,k,2,0,Böcek / Kötü,main,10,k,338,Çiçek / İyi,338,dost,1945286,149751,149409,0,104,24
+7,combined,Çiçek,target,congruent,0,0,1,k,2,0,Böcek / Kötü,main,14,k,444,Çiçek / İyi,444,karanfil,1945286,150451,150003,0,105,25
+7,combined,Kötü,attribute,congruent,0,0,1,d,2,0,Böcek / Kötü,main,9,d,466,Çiçek / İyi,466,trajedi,1945286,151168,150701,0,106,26
+7,combined,Böcek,target,congruent,0,0,1,d,2,0,Böcek / Kötü,main,9,d,549,Çiçek / İyi,549,sivrisinek,1945286,151978,151418,0,107,27
+7,combined,Kötü,attribute,congruent,0,0,1,d,2,0,Böcek / Kötü,main,8,d,395,Çiçek / İyi,395,ölüm,1945286,152626,152228,0,108,28
+7,combined,Çiçek,target,congruent,0,0,1,k,2,0,Böcek / Kötü,main,9,k,598,Çiçek / İyi,598,zambak,1945286,153476,152877,0,109,29
+7,combined,İyi,attribute,congruent,0,0,1,k,2,0,Böcek / Kötü,main,9,k,480,Çiçek / İyi,480,barış,1945286,154209,153726,0,110,30
+7,combined,Böcek,target,congruent,0,0,1,d,2,0,Böcek / Kötü,main,9,d,364,Çiçek / İyi,364,hamamböceği,1945286,154826,154459,0,111,31
+7,combined,İyi,attribute,congruent,0,0,1,k,2,0,Böcek / Kötü,main,10,k,394,Çiçek / İyi,394,tatil,1945286,155478,155077,0,112,32
+7,combined,Böcek,target,congruent,0,0,1,d,2,0,Böcek / Kötü,main,10,d,373,Çiçek / İyi,373,pire,1945286,156101,155726,0,113,33
+7,combined,Kötü,attribute,congruent,0,0,1,d,2,0,Böcek / Kötü,main,9,d,428,Çiçek / İyi,428,cinayet,1945286,156784,156351,0,114,34
+7,combined,Çiçek,target,congruent,0,0,1,k,2,0,Böcek / Kötü,main,10,k,397,Çiçek / İyi,397,lale,1945286,157443,157036,0,115,35
+7,combined,İyi,attribute,congruent,0,0,1,k,2,0,Böcek / Kötü,main,8,k,545,Çiçek / İyi,545,gökkuşağı,1945286,158243,157693,0,116,36
+7,combined,Böcek,target,congruent,0,0,1,d,2,0,Böcek / Kötü,main,10,d,469,Çiçek / İyi,469,karınca,1945286,158968,158493,0,117,37
+7,combined,İyi,attribute,congruent,0,0,1,k,2,0,Böcek / Kötü,main,9,k,341,Çiçek / İyi,341,sevgi,1945286,159559,159217,0,118,38
+7,combined,Böcek,target,congruent,0,0,1,d,2,0,Böcek / Kötü,main,12,d,573,Çiçek / İyi,573,örümcek,1945286,160384,159809,0,119,39
+7,combined,Kötü,attribute,congruent,0,0,1,d,2,0,Böcek / Kötü,main,10,d,524,Çiçek / İyi,524,hapis,1945286,161159,160634,0,120,40

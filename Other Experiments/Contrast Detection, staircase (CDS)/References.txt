@@ -1,0 +1,2 @@
+Allard, R., & Faubert, J. (2008). The noisy-bit method for digital displays: Converting a 256 luminance resolution into a continuous resolution. Behavior Research Methods, 40(3), 735-743. https://doi.org/10.3758/BRM.40.3.735
+Battaglini, L., Contemori, G., Campana, G., Bertamini, M., Ruffato, G., & Maniglia, M. (2025). Characterization of contrast-mediated collinear interactions in the human visual system. Scientific Reports, 15, 11877. https://doi.org/10.1038/s41598-025-94361-y

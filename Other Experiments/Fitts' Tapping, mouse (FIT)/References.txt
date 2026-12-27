@@ -1,0 +1,3 @@
+Bachmann, D., Weichert, F., & Rinkenauer, G. (2014). Evaluation of the Leap Motion Controller as a new contact-free pointing device. Sensors, 15(1), 214-233. https://doi.org/10.3390/s150100214
+Fitts, P. M. (1954). The information capacity of the human motor system in controlling the amplitude of movement. Journal of Experimental Psychology, 47(6), 381-391. https://doi.org/10.1037/h0055392
+Soukoreff, R. W., & MacKenzie, I. S. (2004). Towards a standard for pointing device evaluation, perspectives on 27 years of Fitts' law research in HCI. International Journal of Human-Computer Studies, 61(6), 751-789. https://doi.org/10.1016/j.ijhcs.2004.09.001

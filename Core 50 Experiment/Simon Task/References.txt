@@ -1,0 +1,3 @@
+Hübner, R., & Töbel, L. (2019). Conflict resolution in the Eriksen flanker task: Similarities and differences to the Simon task. PLOS ONE, 14(3), e0214203. https://doi.org/10.1371/journal.pone.0214203
+Simon, J. R., & Rudell, A. P. (1967). Auditory S-R compatibility: The effect of an irrelevant cue on information processing. Journal of Applied Psychology, 51(3), 300-304. https://doi.org/10.1037/h0020586
+Hommel, B. (2011). The Simon effect as tool and heuristic. Acta Psychologica, 136(2), 189-202. https://doi.org/10.1016/j.actpsy.2010.04.011

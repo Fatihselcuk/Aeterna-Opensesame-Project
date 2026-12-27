@@ -1,0 +1,6 @@
+Friedman, N. P., & Miyake, A. (2004). The relations among inhibition and interference control functions: A latent-variable analysis. Journal of Experimental Psychology: General, 133(1), 101-135. https://doi.org/10.1037/0096-3445.133.1.101
+Hedge, C., Powell, G., & Sumner, P. (2018). The reliability paradox: Why robust cognitive tasks do not produce reliable individual differences. Behavior Research Methods, 50(3), 1166-1186. https://doi.org/10.3758/s13428-017-0935-1
+MacLeod, C. M. (1991). Half a century of research on the Stroop effect: An integrative review. Psychological Bulletin, 109(2), 163-203. https://doi.org/10.1037/0033-2909.109.2.163
+Sezer, T., & Karadağ, Ö. (2025). A Turkish word frequency tool: LexiTR Frequency. Ana Dili Eğitimi Dergisi, 13(2), 266-276. https://doi.org/10.16916/aded.1636416
+Stroop, J. R. (1935). Studies of interference in serial verbal reactions. Journal of Experimental Psychology, 18(6), 643-662. https://doi.org/10.1037/h0054651
+Suggested citation: Selçuk, F. (2026). CogArchive: INH-03, Stroop Task [OpenSesame paradigm]. Open Science Framework. https://osf.io/eb897

@@ -1,0 +1,4 @@
+Abroms, B. D., & Fillmore, M. T. (2004). Alcohol-induced impairment of inhibitory mechanisms involved in visual search. Experimental and Clinical Psychopharmacology, 12(4), 243–250. https://doi.org/10.1037/1064-1297.12.4.243
+Klein, R. M. (2000). Inhibition of return. Trends in Cognitive Sciences, 4(4), 138–147. https://doi.org/10.1016/S1364-6613(00)01452-2
+Millisecond Software. (n.d.). Inhibition of Return (IOR) [Inquisit 7 script manual]. https://www.millisecond.com/library/v7/ior/ior/inhibitionofreturn.manual
+Posner, M. I., & Cohen, Y. (1984). Components of visual orienting. In H. Bouma & D. G. Bouwhuis (Eds.), Attention and performance X: Control of language processes (pp. 531–556). Erlbaum.

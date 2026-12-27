@@ -1,0 +1,5 @@
+Bakan, P. (1959). Extraversion-introversion and improvement in an auditory vigilance task. British Journal of Psychology, 50(4), 325-332. https://doi.org/10.1111/j.2044-8295.1959.tb00711.x
+Evans, S., Clarke, D., Dowell, N. G., Tabet, N., King, S. L., Hutton, S. B., & Rusted, J. M. (2018). Using event-related fMRI to examine sustained attention processes and effects of APOE ε4 in young adults. PLOS ONE, 13(6), e0198312. https://doi.org/10.1371/journal.pone.0198312
+Grier, J. B. (1971). Nonparametric indexes for sensitivity and bias: Computing formulas. Psychological Bulletin, 75(6), 424-429. https://doi.org/10.1037/h0031246
+Neale, C., Johnston, P., Hughes, M., & Scholey, A. (2015). Functional activation during the rapid visual information processing task in a middle aged cohort: An fMRI study. PLOS ONE, 10(10), e0138994. https://doi.org/10.1371/journal.pone.0138994
+Wesnes, K., & Warburton, D. M. (1984). Effects of scopolamine and nicotine on human rapid information processing performance. Psychopharmacology, 82(3), 147-150. https://doi.org/10.1007/BF00427761

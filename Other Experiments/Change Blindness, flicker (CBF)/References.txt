@@ -1,0 +1,3 @@
+Rensink, R. A., O'Regan, J. K., & Clark, J. J. (1997). To see or not to see: The need for attention to perceive changes in scenes. Psychological Science, 8(5), 368-373. https://doi.org/10.1111/j.1467-9280.1997.tb00427.x
+Simons, D. J., & Rensink, R. A. (2005). Change blindness: Past, present, and future. Trends in Cognitive Sciences, 9(1), 16-20. https://doi.org/10.1016/j.tics.2004.11.006
+Wright, R. D., Pellaers, A. C., & deKergommeaux, R. T. (2024). Detecting multiple simultaneous and sequential feature changes. Frontiers in Cognition, 3, 1436351. https://doi.org/10.3389/fcogn.2024.1436351

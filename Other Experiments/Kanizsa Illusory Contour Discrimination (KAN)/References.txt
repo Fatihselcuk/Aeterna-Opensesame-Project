@@ -1,0 +1,4 @@
+Gold, J. M., Murray, R. F., Bennett, P. J., & Sekuler, A. B. (2000). Deriving behavioural receptive fields for visually completed contours. Current Biology, 10(11), 663-666. https://doi.org/10.1016/S0960-9822(00)00523-6
+Kanizsa, G. (1976). Subjective contours. Scientific American, 234(4), 48-52. https://doi.org/10.1038/scientificamerican0476-48
+Keane, B. P., Barch, D. M., Mill, R. D., Silverstein, S. M., Krekelberg, B., & Cole, M. W. (2021). Brain network mechanisms of visual shape completion. NeuroImage, 236, 118069. https://doi.org/10.1016/j.neuroimage.2021.118069
+Ringach, D. L., & Shapley, R. (1996). Spatial and temporal properties of illusory contours and amodal boundary completion. Vision Research, 36(19), 3037-3050. https://doi.org/10.1016/0042-6989(96)00062-4

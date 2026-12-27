@@ -1,0 +1,5 @@
+Dali, G., Brosnan, M., Tiego, J., Johnson, B. P., Fornito, A., Bellgrove, M. A., & Hester, R. (2022). Examining the neural correlates of error awareness in a large fMRI study. Cerebral Cortex, 33(2), 458-468. https://doi.org/10.1093/cercor/bhac077
+Hester, R., Foxe, J. J., Molholm, S., Shpaner, M., & Garavan, H. (2005). Neural mechanisms involved in error processing: A comparison of errors made with and without awareness. NeuroImage, 27(3), 602-608. https://doi.org/10.1016/j.neuroimage.2005.04.035
+Hester, R., Nestor, L., & Garavan, H. (2009). Impaired error awareness and anterior cingulate cortex hypoactivity in chronic cannabis users. Neuropsychopharmacology, 34(11), 2450-2458. https://doi.org/10.1038/npp.2009.67
+Masina, F., Di Rosa, E., & Mapelli, D. (2018). Intra-individual variability of error awareness and post-error slowing in three different age-groups. Frontiers in Psychology, 9, 902. https://doi.org/10.3389/fpsyg.2018.00902
+Orr, C., & Hester, R. (2012). Error-related anterior cingulate cortex activity and the prediction of conscious error awareness. Frontiers in Human Neuroscience, 6, 177. https://doi.org/10.3389/fnhum.2012.00177

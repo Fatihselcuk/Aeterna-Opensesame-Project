@@ -1,0 +1,9 @@
+Material of this English version:
+Layher, E., Masri, H., Durdle, C., & Miller, M. B. (2026). Inferring false memories: "remembering" words not presented in lists [Preprint, not peer reviewed]. PsyArXiv. https://osf.io/preprints/psyarxiv/txyqe_v2
+Word lists: https://osf.io/wz9cn (file task/exp1/drm01_v2.osexp; BSD 2-Clause licence, Copyright 2024 The Regents of the University of California). Ten of the 100 lists were selected; words and word order are unchanged. The false recognition rates come from the data of Experiment 1 in the same project.
+
+References of the original version:
+Deese, J. (1959). On the prediction of occurrence of particular verbal intrusions in immediate recall. Journal of Experimental Psychology, 58(1), 17–22. https://doi.org/10.1037/h0046671
+Kapucu, A., Kılıç, A., Özkılıç, Y., & Sarıbaz, B. (2021). Turkish emotional word norms for arousal, valence, and discrete emotion categories. Psychological Reports, 124(1), 188–209. https://doi.org/10.1177/0033294118814722
+Roediger, H. L., & McDermott, K. B. (1995). Creating false memories: Remembering words not presented in lists. Journal of Experimental Psychology: Learning, Memory, and Cognition, 21(4), 803–814. https://doi.org/10.1037/0278-7393.21.4.803
+Yüvrük, E., Turan, H., & Kapucu, A. (2019). Duygu içerikli sözcüklerden oluşan Türkçe DRM listelerinin geliştirilmesi [Development of Turkish DRM lists consisting of emotional words]. Psikoloji Çalışmaları, 39(2), 245–266. https://doi.org/10.26650/SP2019-0026

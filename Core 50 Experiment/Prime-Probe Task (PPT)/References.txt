@@ -1,0 +1,4 @@
+Schmidt, J. R., & Weissman, D. H. (2014). Congruency sequence effects without feature integration or contingency learning confounds. PLoS ONE, 9(7), e102337. https://doi.org/10.1371/journal.pone.0102337
+Kunde, W., & Wühr, P. (2006). Sequential modulations of correspondence effects across spatial dimensions and tasks. Memory & Cognition, 34(2), 356–367. https://doi.org/10.3758/BF03193413
+Gratton, G., Coles, M. G. H., & Donchin, E. (1992). Optimizing the use of information: Strategic control of activation of responses. Journal of Experimental Psychology: General, 121(4), 480–506. https://doi.org/10.1037/0096-3445.121.4.480
+Weissman, D. H., Jiang, J., & Egner, T. (2014). Determinants of congruency sequence effects without learning and memory confounds. Journal of Experimental Psychology: Human Perception and Performance, 40(5), 2022–2037. https://doi.org/10.1037/a0037454

@@ -1,0 +1,191 @@
+﻿block,block_type,category,category_type,condition,congruent_first,consecutive_timeouts,correct,correct_response,counterbalance,error_count,left_label,phase,prep_ms,response,response_time,right_label,rt_correct,stimulus,subject_nr,t_blank,t_stimulus,timed_out,trial,trial_in_block
+1,target,Insect,target,target,1,0,1,d,3,0,Insect,practice,NA,d,442,Flower,442,spider,1944679,6375,5898,0,1,1
+1,target,Flower,target,target,1,0,0,k,3,1,Insect,practice,5,d,439,Flower,862,daisy,1944679,7540,6650,0,2,2
+1,target,Insect,target,target,1,0,1,d,3,0,Insect,practice,3,d,454,Flower,454,cockroach,1944679,8251,7791,0,3,3
+1,target,Insect,target,target,1,0,1,d,3,0,Insect,practice,5,d,580,Flower,580,ant,1944679,9093,8509,0,4,4
+1,target,Flower,target,target,1,0,1,k,3,0,Insect,practice,7,k,457,Flower,457,tulip,1944679,9799,9340,0,5,5
+1,target,Flower,target,target,1,0,1,k,3,0,Insect,practice,6,k,374,Flower,374,carnation,1944679,10424,10048,0,6,6
+1,target,Insect,target,target,1,0,1,d,3,0,Insect,practice,8,d,618,Flower,618,mosquito,1944679,11301,10675,0,7,7
+1,target,Flower,target,target,1,0,1,k,3,0,Insect,practice,7,k,452,Flower,452,lily,1944679,12009,11548,0,8,8
+1,target,Insect,target,target,1,0,1,d,3,0,Insect,practice,8,d,412,Flower,412,flea,1944679,12676,12257,0,9,9
+1,target,Flower,target,target,1,0,1,k,3,0,Insect,practice,7,k,545,Flower,545,violet,1944679,13476,12923,0,10,10
+1,target,Insect,target,target,1,0,1,d,3,0,Insect,practice,7,d,547,Flower,547,mosquito,1944679,14274,13723,0,11,11
+1,target,Flower,target,target,1,0,1,k,3,0,Insect,practice,7,k,362,Flower,362,tulip,1944679,14890,14523,0,12,12
+1,target,Insect,target,target,1,0,1,d,3,0,Insect,practice,7,d,365,Flower,365,cockroach,1944679,15507,15140,0,13,13
+1,target,Insect,target,target,1,0,1,d,3,0,Insect,practice,7,d,491,Flower,491,ant,1944679,16257,15757,0,14,14
+1,target,Insect,target,target,1,0,1,d,3,0,Insect,practice,7,d,509,Flower,509,spider,1944679,17018,16507,0,15,15
+1,target,Flower,target,target,1,0,1,k,3,0,Insect,practice,6,k,542,Flower,542,violet,1944679,17818,17266,0,16,16
+1,target,Flower,target,target,1,0,1,k,3,0,Insect,practice,6,k,487,Flower,487,daisy,1944679,18557,18066,0,17,17
+1,target,Flower,target,target,1,0,1,k,3,0,Insect,practice,7,k,589,Flower,589,carnation,1944679,19399,18808,0,18,18
+1,target,Flower,target,target,1,0,1,k,3,0,Insect,practice,8,k,588,Flower,588,lily,1944679,20241,19649,0,19,19
+1,target,Insect,target,target,1,0,1,d,3,0,Insect,practice,6,d,583,Flower,583,flea,1944679,21082,20490,0,20,20
+2,attribute,Pleasant,attribute,attribute,1,0,1,k,3,0,Unpleasant,practice,NA,k,549,Pleasant,549,peace,1944679,24308,23756,0,21,1
+2,attribute,Pleasant,attribute,attribute,1,0,1,k,3,0,Unpleasant,practice,7,k,372,Pleasant,372,friend,1944679,24932,24557,0,22,2
+2,attribute,Unpleasant,attribute,attribute,1,0,1,d,3,0,Unpleasant,practice,7,d,602,Pleasant,602,jail,1944679,25791,25182,0,23,3
+2,attribute,Unpleasant,attribute,attribute,1,0,1,d,3,0,Unpleasant,practice,7,d,341,Pleasant,341,accident,1944679,26382,26040,0,24,4
+2,attribute,Unpleasant,attribute,attribute,1,0,1,d,3,0,Unpleasant,practice,8,d,580,Pleasant,580,death,1944679,27216,26632,0,25,5
+2,attribute,Pleasant,attribute,attribute,1,0,1,k,3,0,Unpleasant,practice,6,k,596,Pleasant,596,love,1944679,28066,27465,0,26,6
+2,attribute,Pleasant,attribute,attribute,1,0,1,k,3,0,Unpleasant,practice,6,k,374,Pleasant,374,vacation,1944679,28690,28314,0,27,7
+2,attribute,Unpleasant,attribute,attribute,1,0,1,d,3,0,Unpleasant,practice,8,d,376,Pleasant,376,murder,1944679,29325,28940,0,28,8
+2,attribute,Unpleasant,attribute,attribute,1,0,1,d,3,0,Unpleasant,practice,7,d,524,Pleasant,524,tragedy,1944679,30099,29573,0,29,9
+2,attribute,Pleasant,attribute,attribute,1,0,1,k,3,0,Unpleasant,practice,7,k,544,Pleasant,544,rainbow,1944679,30900,30348,0,30,10
+2,attribute,Unpleasant,attribute,attribute,1,0,1,d,3,0,Unpleasant,practice,6,d,479,Pleasant,479,jail,1944679,31632,31150,0,31,11
+2,attribute,Unpleasant,attribute,attribute,1,0,1,d,3,0,Unpleasant,practice,7,d,564,Pleasant,564,tragedy,1944679,32459,31884,0,32,12
+2,attribute,Unpleasant,attribute,attribute,1,0,1,d,3,0,Unpleasant,practice,7,d,338,Pleasant,338,murder,1944679,33049,32707,0,33,13
+2,attribute,Pleasant,attribute,attribute,1,0,1,k,3,0,Unpleasant,practice,6,k,451,Pleasant,451,peace,1944679,33757,33297,0,34,14
+2,attribute,Pleasant,attribute,attribute,1,0,1,k,3,0,Unpleasant,practice,7,k,371,Pleasant,371,love,1944679,34382,34006,0,35,15
+2,attribute,Pleasant,attribute,attribute,1,0,1,k,3,0,Unpleasant,practice,7,k,384,Pleasant,384,rainbow,1944679,35026,34632,0,36,16
+2,attribute,Unpleasant,attribute,attribute,1,0,0,d,3,1,Unpleasant,practice,7,k,555,Pleasant,1018,death,1944679,36300,35274,0,37,17
+2,attribute,Pleasant,attribute,attribute,1,0,1,k,3,0,Unpleasant,practice,6,k,349,Pleasant,349,vacation,1944679,36899,36548,0,38,18
+2,attribute,Unpleasant,attribute,attribute,1,0,1,d,3,0,Unpleasant,practice,7,d,381,Pleasant,381,accident,1944679,37531,37148,0,39,19
+2,attribute,Pleasant,attribute,attribute,1,0,1,k,3,0,Unpleasant,practice,7,k,377,Pleasant,377,friend,1944679,38166,37784,0,40,20
+3,combined,Flower,target,congruent,1,0,1,k,3,0,Insect / Unpleasant,main,NA,k,386,Flower / Pleasant,386,violet,1944679,41457,41066,0,1,1
+3,combined,Pleasant,attribute,congruent,1,0,1,k,3,0,Insect / Unpleasant,main,10,k,537,Flower / Pleasant,537,peace,1944679,42250,41707,0,2,2
+3,combined,Insect,target,congruent,1,0,1,d,3,0,Insect / Unpleasant,main,10,d,457,Flower / Pleasant,457,mosquito,1944679,42966,42499,0,3,3
+3,combined,Unpleasant,attribute,congruent,1,0,1,d,3,0,Insect / Unpleasant,main,9,d,586,Flower / Pleasant,586,murder,1944679,43807,43218,0,4,4
+3,combined,Flower,target,congruent,1,0,1,k,3,0,Insect / Unpleasant,main,10,k,552,Flower / Pleasant,552,tulip,1944679,44616,44057,0,5,5
+3,combined,Unpleasant,attribute,congruent,1,0,1,d,3,0,Insect / Unpleasant,main,9,d,408,Flower / Pleasant,408,accident,1944679,45283,44865,0,6,6
+3,combined,Flower,target,congruent,1,0,1,k,3,0,Insect / Unpleasant,main,5,k,549,Flower / Pleasant,549,carnation,1944679,46083,45532,0,7,7
+3,combined,Unpleasant,attribute,congruent,1,0,1,d,3,0,Insect / Unpleasant,main,8,d,549,Flower / Pleasant,549,death,1944679,46882,46332,0,8,8
+3,combined,Flower,target,congruent,1,0,1,k,3,0,Insect / Unpleasant,main,10,k,400,Flower / Pleasant,400,lily,1944679,47541,47132,0,9,9
+3,combined,Unpleasant,attribute,congruent,1,0,1,d,3,0,Insect / Unpleasant,main,9,d,345,Flower / Pleasant,345,tragedy,1944679,48141,47792,0,10,10
+3,combined,Insect,target,congruent,1,0,1,d,3,0,Insect / Unpleasant,main,10,d,482,Flower / Pleasant,482,flea,1944679,48884,48391,0,11,11
+3,combined,Unpleasant,attribute,congruent,1,0,1,d,3,0,Insect / Unpleasant,main,12,d,501,Flower / Pleasant,501,jail,1944679,49635,49132,0,12,12
+3,combined,Flower,target,congruent,1,0,1,k,3,0,Insect / Unpleasant,main,9,k,623,Flower / Pleasant,623,daisy,1944679,50508,49882,0,13,13
+3,combined,Pleasant,attribute,congruent,1,0,1,k,3,0,Insect / Unpleasant,main,8,k,496,Flower / Pleasant,496,rainbow,1944679,51257,50757,0,14,14
+3,combined,Insect,target,congruent,1,0,1,d,3,0,Insect / Unpleasant,main,9,d,524,Flower / Pleasant,524,cockroach,1944679,52035,51509,0,15,15
+3,combined,Pleasant,attribute,congruent,1,0,1,k,3,0,Insect / Unpleasant,main,9,k,536,Flower / Pleasant,536,vacation,1944679,52824,52284,0,16,16
+3,combined,Insect,target,congruent,1,0,1,d,3,0,Insect / Unpleasant,main,8,d,474,Flower / Pleasant,474,spider,1944679,53557,53074,0,17,17
+3,combined,Pleasant,attribute,congruent,1,0,1,k,3,0,Insect / Unpleasant,main,10,k,562,Flower / Pleasant,562,love,1944679,54376,53807,0,18,18
+3,combined,Insect,target,congruent,1,0,1,d,3,0,Insect / Unpleasant,main,10,d,373,Flower / Pleasant,373,ant,1944679,54999,54624,0,19,19
+3,combined,Pleasant,attribute,congruent,1,0,1,k,3,0,Insect / Unpleasant,main,9,k,619,Flower / Pleasant,619,friend,1944679,55876,55249,0,20,20
+4,combined,Insect,target,congruent,1,0,1,d,3,0,Insect / Unpleasant,main,NA,d,400,Flower / Pleasant,400,ant,1944679,58900,58492,0,21,1
+4,combined,Unpleasant,attribute,congruent,1,0,1,d,3,0,Insect / Unpleasant,main,10,d,356,Flower / Pleasant,356,murder,1944679,59507,59149,0,22,2
+4,combined,Flower,target,congruent,1,0,1,k,3,0,Insect / Unpleasant,main,9,k,459,Flower / Pleasant,459,lily,1944679,60224,59757,0,23,3
+4,combined,Pleasant,attribute,congruent,1,0,1,k,3,0,Insect / Unpleasant,main,9,k,426,Flower / Pleasant,426,love,1944679,60909,60474,0,24,4
+4,combined,Flower,target,congruent,1,0,1,k,3,0,Insect / Unpleasant,main,9,k,476,Flower / Pleasant,476,tulip,1944679,61641,61157,0,25,5
+4,combined,Unpleasant,attribute,congruent,1,0,1,d,3,0,Insect / Unpleasant,main,9,d,371,Flower / Pleasant,371,death,1944679,62267,61890,0,26,6
+4,combined,Insect,target,congruent,1,0,1,d,3,0,Insect / Unpleasant,main,10,d,349,Flower / Pleasant,349,mosquito,1944679,62866,62515,0,27,7
+4,combined,Unpleasant,attribute,congruent,1,0,1,d,3,0,Insect / Unpleasant,main,8,d,444,Flower / Pleasant,444,accident,1944679,63566,63117,0,28,8
+4,combined,Flower,target,congruent,1,0,1,k,3,0,Insect / Unpleasant,main,9,k,569,Flower / Pleasant,569,carnation,1944679,64391,63816,0,29,9
+4,combined,Pleasant,attribute,congruent,1,0,1,k,3,0,Insect / Unpleasant,main,10,k,597,Flower / Pleasant,597,peace,1944679,65241,64643,0,30,10
+4,combined,Insect,target,congruent,1,0,1,d,3,0,Insect / Unpleasant,main,9,d,538,Flower / Pleasant,538,cockroach,1944679,66032,65491,0,31,11
+4,combined,Unpleasant,attribute,congruent,1,0,1,d,3,0,Insect / Unpleasant,main,10,d,497,Flower / Pleasant,497,jail,1944679,66783,66284,0,32,12
+4,combined,Flower,target,congruent,1,0,1,k,3,0,Insect / Unpleasant,main,10,k,421,Flower / Pleasant,421,daisy,1944679,67457,67032,0,33,13
+4,combined,Pleasant,attribute,congruent,1,0,1,k,3,0,Insect / Unpleasant,main,10,k,538,Flower / Pleasant,538,rainbow,1944679,68251,67707,0,34,14
+4,combined,Insect,target,congruent,1,0,1,d,3,0,Insect / Unpleasant,main,9,d,554,Flower / Pleasant,554,flea,1944679,69059,68499,0,35,15
+4,combined,Pleasant,attribute,congruent,1,0,1,k,3,0,Insect / Unpleasant,main,11,k,541,Flower / Pleasant,541,vacation,1944679,69849,69307,0,36,16
+4,combined,Flower,target,congruent,1,0,1,k,3,0,Insect / Unpleasant,main,10,k,473,Flower / Pleasant,473,violet,1944679,70574,70099,0,37,17
+4,combined,Pleasant,attribute,congruent,1,0,1,k,3,0,Insect / Unpleasant,main,10,k,597,Flower / Pleasant,597,friend,1944679,71426,70824,0,38,18
+4,combined,Insect,target,congruent,1,0,1,d,3,0,Insect / Unpleasant,main,9,d,372,Flower / Pleasant,372,spider,1944679,72049,71676,0,39,19
+4,combined,Unpleasant,attribute,congruent,1,0,1,d,3,0,Insect / Unpleasant,main,10,d,532,Flower / Pleasant,532,tragedy,1944679,72841,72299,0,40,20
+4,combined,Flower,target,congruent,1,0,1,k,3,0,Insect / Unpleasant,main,8,k,534,Flower / Pleasant,534,carnation,1944679,73635,73090,0,41,21
+4,combined,Unpleasant,attribute,congruent,1,0,1,d,3,0,Insect / Unpleasant,main,9,d,569,Flower / Pleasant,569,tragedy,1944679,74458,73884,0,42,22
+4,combined,Flower,target,congruent,1,0,1,k,3,0,Insect / Unpleasant,main,9,k,438,Flower / Pleasant,438,lily,1944679,75149,74707,0,43,23
+4,combined,Pleasant,attribute,congruent,1,0,1,k,3,0,Insect / Unpleasant,main,9,k,606,Flower / Pleasant,606,love,1944679,76007,75399,0,44,24
+4,combined,Flower,target,congruent,1,0,1,k,3,0,Insect / Unpleasant,main,9,k,427,Flower / Pleasant,427,violet,1944679,76691,76257,0,45,25
+4,combined,Unpleasant,attribute,congruent,1,0,1,d,3,0,Insect / Unpleasant,main,10,d,444,Flower / Pleasant,444,jail,1944679,77393,76940,0,46,26
+4,combined,Flower,target,congruent,1,0,1,k,3,0,Insect / Unpleasant,main,9,k,624,Flower / Pleasant,624,daisy,1944679,78268,77640,0,47,27
+4,combined,Unpleasant,attribute,congruent,1,0,1,d,3,0,Insect / Unpleasant,main,9,d,506,Flower / Pleasant,506,accident,1944679,79032,78518,0,48,28
+4,combined,Insect,target,congruent,1,0,1,d,3,0,Insect / Unpleasant,main,9,d,535,Flower / Pleasant,535,ant,1944679,79824,79282,0,49,29
+4,combined,Pleasant,attribute,congruent,1,0,1,k,3,0,Insect / Unpleasant,main,12,k,548,Flower / Pleasant,548,vacation,1944679,80632,80076,0,50,30
+4,combined,Insect,target,congruent,1,0,0,d,3,1,Insect / Unpleasant,main,8,k,354,Flower / Pleasant,839,flea,1944679,81724,80882,0,51,31
+4,combined,Unpleasant,attribute,congruent,1,0,1,d,3,0,Insect / Unpleasant,main,9,d,574,Flower / Pleasant,574,death,1944679,82560,81974,0,52,32
+4,combined,Insect,target,congruent,1,0,1,d,3,0,Insect / Unpleasant,main,8,d,451,Flower / Pleasant,451,cockroach,1944679,83266,82809,0,53,33
+4,combined,Pleasant,attribute,congruent,1,0,1,k,3,0,Insect / Unpleasant,main,9,k,622,Flower / Pleasant,622,friend,1944679,84141,83515,0,54,34
+4,combined,Insect,target,congruent,1,0,1,d,3,0,Insect / Unpleasant,main,8,d,436,Flower / Pleasant,436,spider,1944679,84832,84392,0,55,35
+4,combined,Pleasant,attribute,congruent,1,0,1,k,3,0,Insect / Unpleasant,main,10,k,558,Flower / Pleasant,558,peace,1944679,85649,85082,0,56,36
+4,combined,Flower,target,congruent,1,0,1,k,3,0,Insect / Unpleasant,main,8,k,433,Flower / Pleasant,433,tulip,1944679,86335,85899,0,57,37
+4,combined,Unpleasant,attribute,congruent,1,0,1,d,3,0,Insect / Unpleasant,main,9,d,527,Flower / Pleasant,527,murder,1944679,87116,86582,0,58,38
+4,combined,Insect,target,congruent,1,0,1,d,3,0,Insect / Unpleasant,main,9,d,354,Flower / Pleasant,354,mosquito,1944679,87724,87367,0,59,39
+4,combined,Pleasant,attribute,congruent,1,0,1,k,3,0,Insect / Unpleasant,main,10,k,513,Flower / Pleasant,513,rainbow,1944679,88491,87976,0,60,40
+5,target_reversed,Flower,target,target_reversed,1,0,1,d,3,0,Flower,practice,NA,d,579,Insect,579,carnation,1944679,91642,91058,0,41,1
+5,target_reversed,Flower,target,target_reversed,1,0,1,d,3,0,Flower,practice,6,d,382,Insect,382,tulip,1944679,92276,91890,0,42,2
+5,target_reversed,Insect,target,target_reversed,1,0,1,k,3,0,Flower,practice,6,k,349,Insect,349,mosquito,1944679,92876,92523,0,43,3
+5,target_reversed,Flower,target,target_reversed,1,0,1,d,3,0,Flower,practice,6,d,537,Insect,537,violet,1944679,93666,93124,0,44,4
+5,target_reversed,Flower,target,target_reversed,1,0,1,d,3,0,Flower,practice,6,d,381,Insect,381,daisy,1944679,94299,93916,0,45,5
+5,target_reversed,Flower,target,target_reversed,1,0,1,d,3,0,Flower,practice,7,d,616,Insect,616,lily,1944679,95166,94549,0,46,6
+5,target_reversed,Insect,target,target_reversed,1,0,1,k,3,0,Flower,practice,6,k,338,Insect,338,cockroach,1944679,95758,95415,0,47,7
+5,target_reversed,Insect,target,target_reversed,1,0,1,k,3,0,Flower,practice,7,k,369,Insect,369,flea,1944679,96382,96008,0,48,8
+5,target_reversed,Insect,target,target_reversed,1,0,1,k,3,0,Flower,practice,7,k,425,Insect,425,spider,1944679,97058,96632,0,49,9
+5,target_reversed,Insect,target,target_reversed,1,0,1,k,3,0,Flower,practice,5,k,541,Insect,541,ant,1944679,97849,97307,0,50,10
+5,target_reversed,Flower,target,target_reversed,1,0,1,d,3,0,Flower,practice,6,d,515,Insect,515,tulip,1944679,98616,98098,0,51,11
+5,target_reversed,Insect,target,target_reversed,1,0,1,k,3,0,Flower,practice,6,k,483,Insect,483,cockroach,1944679,99357,98865,0,52,12
+5,target_reversed,Flower,target,target_reversed,1,0,1,d,3,0,Flower,practice,6,d,514,Insect,514,violet,1944679,100125,99607,0,53,13
+5,target_reversed,Flower,target,target_reversed,1,0,1,d,3,0,Flower,practice,6,d,623,Insect,623,lily,1944679,101000,100374,0,54,14
+5,target_reversed,Insect,target,target_reversed,1,0,1,k,3,0,Flower,practice,6,k,368,Insect,368,mosquito,1944679,101618,101249,0,55,15
+5,target_reversed,Insect,target,target_reversed,1,0,1,k,3,0,Flower,practice,6,k,461,Insect,461,ant,1944679,102333,101868,0,56,16
+5,target_reversed,Insect,target,target_reversed,1,0,1,k,3,0,Flower,practice,6,k,339,Insect,339,spider,1944679,102924,102582,0,57,17
+5,target_reversed,Insect,target,target_reversed,1,0,1,k,3,0,Flower,practice,7,k,569,Insect,569,flea,1944679,103751,103176,0,58,18
+5,target_reversed,Flower,target,target_reversed,1,0,1,d,3,0,Flower,practice,6,d,462,Insect,462,carnation,1944679,104466,103999,0,59,19
+5,target_reversed,Flower,target,target_reversed,1,0,1,d,3,0,Flower,practice,6,d,540,Insect,540,daisy,1944679,105266,104717,0,60,20
+5,target_reversed,Flower,target,target_reversed,1,0,1,d,3,0,Flower,practice,7,d,523,Insect,523,lily,1944679,106051,105517,0,61,21
+5,target_reversed,Insect,target,target_reversed,1,0,1,k,3,0,Flower,practice,6,k,545,Insect,545,ant,1944679,106849,106300,0,62,22
+5,target_reversed,Flower,target,target_reversed,1,0,1,d,3,0,Flower,practice,7,d,389,Insect,389,carnation,1944679,107491,107100,0,63,23
+5,target_reversed,Insect,target,target_reversed,1,0,1,k,3,0,Flower,practice,7,k,417,Insect,417,flea,1944679,108158,107740,0,64,24
+5,target_reversed,Flower,target,target_reversed,1,0,1,d,3,0,Flower,practice,7,d,389,Insect,389,tulip,1944679,108799,108407,0,65,25
+5,target_reversed,Insect,target,target_reversed,1,0,1,k,3,0,Flower,practice,6,k,528,Insect,528,mosquito,1944679,109584,109049,0,66,26
+5,target_reversed,Insect,target,target_reversed,1,0,1,k,3,0,Flower,practice,7,k,444,Insect,444,spider,1944679,110285,109832,0,67,27
+5,target_reversed,Flower,target,target_reversed,1,0,1,d,3,0,Flower,practice,6,d,365,Insect,365,violet,1944679,110901,110532,0,68,28
+5,target_reversed,Flower,target,target_reversed,1,0,1,d,3,0,Flower,practice,7,d,572,Insect,572,daisy,1944679,111724,111149,0,69,29
+5,target_reversed,Insect,target,target_reversed,1,0,1,k,3,0,Flower,practice,6,k,537,Insect,537,cockroach,1944679,112516,111976,0,70,30
+6,combined,Flower,target,incongruent,1,0,1,d,3,0,Flower / Unpleasant,main,NA,d,565,Insect / Pleasant,565,daisy,1944679,116174,115608,0,61,1
+6,combined,Unpleasant,attribute,incongruent,1,0,0,d,3,1,Flower / Unpleasant,main,13,k,621,Insect / Pleasant,1033,death,1944679,117466,116424,0,62,2
+6,combined,Insect,target,incongruent,1,0,1,k,3,0,Flower / Unpleasant,main,10,k,359,Insect / Pleasant,359,mosquito,1944679,118083,117718,0,63,3
+6,combined,Pleasant,attribute,incongruent,1,0,1,k,3,0,Flower / Unpleasant,main,9,k,565,Insect / Pleasant,565,love,1944679,118899,118332,0,64,4
+6,combined,Flower,target,incongruent,1,0,1,d,3,0,Flower / Unpleasant,main,10,d,580,Insect / Pleasant,580,tulip,1944679,119735,119149,0,65,5
+6,combined,Unpleasant,attribute,incongruent,1,0,1,d,3,0,Flower / Unpleasant,main,9,d,486,Insect / Pleasant,486,tragedy,1944679,120475,119982,0,66,6
+6,combined,Insect,target,incongruent,1,0,1,k,3,0,Flower / Unpleasant,main,8,k,540,Insect / Pleasant,540,flea,1944679,121268,120724,0,67,7
+6,combined,Pleasant,attribute,incongruent,1,0,1,k,3,0,Flower / Unpleasant,main,9,k,424,Insect / Pleasant,424,peace,1944679,121949,121516,0,68,8
+6,combined,Flower,target,incongruent,1,0,1,d,3,0,Flower / Unpleasant,main,9,d,525,Insect / Pleasant,525,violet,1944679,122726,122199,0,69,9
+6,combined,Unpleasant,attribute,incongruent,1,0,1,d,3,0,Flower / Unpleasant,main,8,d,393,Insect / Pleasant,393,accident,1944679,123374,122975,0,70,10
+6,combined,Insect,target,incongruent,1,0,1,k,3,0,Flower / Unpleasant,main,9,k,396,Insect / Pleasant,396,ant,1944679,124024,123625,0,71,11
+6,combined,Pleasant,attribute,incongruent,1,0,1,k,3,0,Flower / Unpleasant,main,10,k,590,Insect / Pleasant,590,friend,1944679,124866,124274,0,72,12
+6,combined,Insect,target,incongruent,1,0,0,k,3,5,Flower / Unpleasant,main,8,d,484,Insect / Pleasant,2848,cockroach,1944679,127968,125116,0,73,13
+6,combined,Unpleasant,attribute,incongruent,1,0,1,d,3,0,Flower / Unpleasant,main,10,d,345,Insect / Pleasant,345,murder,1944679,128566,128216,0,74,14
+6,combined,Insect,target,incongruent,1,0,1,k,3,0,Flower / Unpleasant,main,9,k,368,Insect / Pleasant,368,spider,1944679,129191,128816,0,75,15
+6,combined,Pleasant,attribute,incongruent,1,0,1,k,3,0,Flower / Unpleasant,main,10,k,595,Insect / Pleasant,595,vacation,1944679,130041,129441,0,76,16
+6,combined,Flower,target,incongruent,1,0,1,d,3,0,Flower / Unpleasant,main,10,d,398,Insect / Pleasant,398,carnation,1944679,130692,130291,0,77,17
+6,combined,Pleasant,attribute,incongruent,1,0,0,k,3,1,Flower / Unpleasant,main,9,d,396,Insect / Pleasant,992,rainbow,1944679,131934,130941,0,78,18
+6,combined,Flower,target,incongruent,1,0,1,d,3,0,Flower / Unpleasant,main,9,d,384,Insect / Pleasant,384,lily,1944679,132574,132184,0,79,19
+6,combined,Unpleasant,attribute,incongruent,1,0,1,d,3,0,Flower / Unpleasant,main,9,d,425,Insect / Pleasant,425,jail,1944679,133250,132824,0,80,20
+7,combined,Flower,target,incongruent,1,0,1,d,3,0,Flower / Unpleasant,main,NA,d,460,Insect / Pleasant,460,lily,1944679,136841,136377,0,81,1
+7,combined,Pleasant,attribute,incongruent,1,0,1,k,3,0,Flower / Unpleasant,main,12,k,338,Insect / Pleasant,338,rainbow,1944679,137434,137091,0,82,2
+7,combined,Insect,target,incongruent,1,0,1,k,3,0,Flower / Unpleasant,main,9,k,546,Insect / Pleasant,546,ant,1944679,138233,137683,0,83,3
+7,combined,Unpleasant,attribute,incongruent,1,0,1,d,3,0,Flower / Unpleasant,main,8,d,362,Insect / Pleasant,362,accident,1944679,138851,138483,0,84,4
+7,combined,Flower,target,incongruent,1,0,1,d,3,0,Flower / Unpleasant,main,9,d,397,Insect / Pleasant,397,violet,1944679,139499,139099,0,85,5
+7,combined,Unpleasant,attribute,incongruent,1,0,1,d,3,0,Flower / Unpleasant,main,9,d,532,Insect / Pleasant,532,death,1944679,140283,139749,0,86,6
+7,combined,Insect,target,incongruent,1,0,0,k,3,2,Flower / Unpleasant,main,10,d,616,Insect / Pleasant,1400,cockroach,1944679,141941,140532,0,87,7
+7,combined,Pleasant,attribute,incongruent,1,0,1,k,3,0,Flower / Unpleasant,main,8,k,425,Insect / Pleasant,425,love,1944679,142617,142191,0,88,8
+7,combined,Insect,target,incongruent,1,0,1,k,3,0,Flower / Unpleasant,main,9,k,547,Insect / Pleasant,547,flea,1944679,143417,142866,0,89,9
+7,combined,Pleasant,attribute,incongruent,1,0,1,k,3,0,Flower / Unpleasant,main,8,k,493,Insect / Pleasant,493,peace,1944679,144168,143668,0,90,10
+7,combined,Flower,target,incongruent,1,0,0,d,3,3,Flower / Unpleasant,main,9,k,400,Insect / Pleasant,2036,carnation,1944679,146460,144416,0,91,11
+7,combined,Unpleasant,attribute,incongruent,1,0,1,d,3,0,Flower / Unpleasant,main,9,d,495,Insect / Pleasant,495,tragedy,1944679,147206,146710,0,92,12
+7,combined,Flower,target,incongruent,1,0,1,d,3,0,Flower / Unpleasant,main,11,d,407,Insect / Pleasant,407,tulip,1944679,147866,147458,0,93,13
+7,combined,Pleasant,attribute,incongruent,1,0,1,k,3,0,Flower / Unpleasant,main,9,k,428,Insect / Pleasant,428,vacation,1944679,148552,148117,0,94,14
+7,combined,Insect,target,incongruent,1,0,1,k,3,0,Flower / Unpleasant,main,9,k,496,Insect / Pleasant,496,spider,1944679,149300,148801,0,95,15
+7,combined,Unpleasant,attribute,incongruent,1,0,1,d,3,0,Flower / Unpleasant,main,9,d,559,Insect / Pleasant,559,jail,1944679,150117,149549,0,96,16
+7,combined,Flower,target,incongruent,1,0,1,d,3,0,Flower / Unpleasant,main,9,d,364,Insect / Pleasant,364,daisy,1944679,150741,150368,0,97,17
+7,combined,Pleasant,attribute,incongruent,1,0,1,k,3,0,Flower / Unpleasant,main,8,k,560,Insect / Pleasant,560,friend,1944679,151558,150992,0,98,18
+7,combined,Insect,target,incongruent,1,0,1,k,3,0,Flower / Unpleasant,main,10,k,438,Insect / Pleasant,438,mosquito,1944679,152252,151807,0,99,19
+7,combined,Unpleasant,attribute,incongruent,1,0,1,d,3,0,Flower / Unpleasant,main,8,d,446,Insect / Pleasant,446,murder,1944679,152952,152499,0,100,20
+7,combined,Flower,target,incongruent,1,0,1,d,3,0,Flower / Unpleasant,main,9,d,589,Insect / Pleasant,589,lily,1944679,153791,153199,0,101,21
+7,combined,Unpleasant,attribute,incongruent,1,0,1,d,3,0,Flower / Unpleasant,main,9,d,540,Insect / Pleasant,540,jail,1944679,154582,154041,0,102,22
+7,combined,Flower,target,incongruent,1,0,1,d,3,0,Flower / Unpleasant,main,10,d,617,Insect / Pleasant,617,violet,1944679,155460,154832,0,103,23
+7,combined,Pleasant,attribute,incongruent,1,0,1,k,3,0,Flower / Unpleasant,main,9,k,414,Insect / Pleasant,414,love,1944679,156126,155707,0,104,24
+7,combined,Insect,target,incongruent,1,0,1,k,3,0,Flower / Unpleasant,main,11,k,482,Insect / Pleasant,482,flea,1944679,156858,156375,0,105,25
+7,combined,Pleasant,attribute,incongruent,1,0,1,k,3,0,Flower / Unpleasant,main,9,k,338,Insect / Pleasant,338,peace,1944679,157452,157107,0,106,26
+7,combined,Flower,target,incongruent,1,0,1,d,3,0,Flower / Unpleasant,main,9,d,598,Insect / Pleasant,598,daisy,1944679,158310,157702,0,107,27
+7,combined,Unpleasant,attribute,incongruent,1,0,1,d,3,0,Flower / Unpleasant,main,9,d,463,Insect / Pleasant,463,accident,1944679,159025,158557,0,108,28
+7,combined,Insect,target,incongruent,1,0,1,k,3,0,Flower / Unpleasant,main,8,k,476,Insect / Pleasant,476,cockroach,1944679,159760,159276,0,109,29
+7,combined,Unpleasant,attribute,incongruent,1,0,1,d,3,0,Flower / Unpleasant,main,9,d,341,Insect / Pleasant,341,murder,1944679,160358,160008,0,110,30
+7,combined,Insect,target,incongruent,1,0,1,k,3,0,Flower / Unpleasant,main,9,k,397,Insect / Pleasant,397,spider,1944679,161007,160608,0,111,31
+7,combined,Pleasant,attribute,incongruent,1,0,1,k,3,0,Flower / Unpleasant,main,9,k,527,Insect / Pleasant,527,friend,1944679,161792,161257,0,112,32
+7,combined,Flower,target,incongruent,1,0,1,d,3,0,Flower / Unpleasant,main,9,d,431,Insect / Pleasant,431,tulip,1944679,162475,162042,0,113,33
+7,combined,Pleasant,attribute,incongruent,1,0,1,k,3,0,Flower / Unpleasant,main,8,k,491,Insect / Pleasant,491,rainbow,1944679,163225,162726,0,114,34
+7,combined,Flower,target,incongruent,1,0,1,d,3,0,Flower / Unpleasant,main,9,d,575,Insect / Pleasant,575,carnation,1944679,164060,163474,0,115,35
+7,combined,Unpleasant,attribute,incongruent,1,0,1,d,3,0,Flower / Unpleasant,main,8,d,503,Insect / Pleasant,503,tragedy,1944679,164816,164310,0,116,36
+7,combined,Insect,target,incongruent,1,0,1,k,3,0,Flower / Unpleasant,main,10,k,505,Insect / Pleasant,505,ant,1944679,165575,165068,0,117,37
+7,combined,Unpleasant,attribute,incongruent,1,0,1,d,3,0,Flower / Unpleasant,main,8,d,561,Insect / Pleasant,561,death,1944679,166392,165824,0,118,38
+7,combined,Insect,target,incongruent,1,0,1,k,3,0,Flower / Unpleasant,main,10,k,423,Insect / Pleasant,423,mosquito,1944679,167068,166641,0,119,39
+7,combined,Pleasant,attribute,incongruent,1,0,1,k,3,0,Flower / Unpleasant,main,9,k,522,Insect / Pleasant,522,vacation,1944679,167851,167318,0,120,40

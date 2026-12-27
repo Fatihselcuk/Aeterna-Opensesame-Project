@@ -1,0 +1,3 @@
+Draheim, C., Tshukara, J. S., & Engle, R. W. (2024). Replication and extension of the toolbox approach to measuring attention control. Behavior Research Methods, 56(3), 2135-2157. https://doi.org/10.3758/s13428-023-02140-2
+Kane, M. J., Bleckley, M. K., Conway, A. R. A., & Engle, R. W. (2001). A controlled-attention view of working-memory capacity. Journal of Experimental Psychology: General, 130(2), 169-183. https://doi.org/10.1037/0096-3445.130.2.169
+Hallett, P. E. (1978). Primary and secondary saccades to goals defined by instructions. Vision Research, 18(10), 1279-1296. https://doi.org/10.1016/0042-6989(78)90218-3

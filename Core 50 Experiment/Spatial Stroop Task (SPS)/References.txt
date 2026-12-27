@@ -1,0 +1,4 @@
+Viviani, G., Visalli, A., Finos, L., Vallesi, A., & Ambrosini, E. (2024). A comparison between different variants of the spatial Stroop task: The influence of analytic flexibility on Stroop effect estimates and reliability. Behavior Research Methods, 56(2), 934-951. https://doi.org/10.3758/s13428-023-02091-8
+Lu, C.-H., & Proctor, R. W. (1995). The influence of irrelevant location information on performance: A review of the Simon and spatial Stroop effects. Psychonomic Bulletin & Review, 2(2), 174-207. https://doi.org/10.3758/BF03210959
+Stroop, J. R. (1935). Studies of interference in serial verbal reactions. Journal of Experimental Psychology, 18(6), 643-662. https://doi.org/10.1037/h0054651
+Task code (PsyToolkit): Viviani et al., OSF, https://osf.io/9hsnw (ManyStroopTask.zip; "Older" = Peripheral)

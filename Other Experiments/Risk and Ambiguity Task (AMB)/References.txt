@@ -1,0 +1,4 @@
+LoFaro, F. M., Gueguen, M. C. M., Kapoor, A., Alvarez, E. E., Bonagura, D., & Konova, A. B. (2025). Largely intact but less reliable and distributed neural representations of subjective value in human opioid addiction. The Journal of Neuroscience, 45(42), e0679252025. https://doi.org/10.1523/JNEUROSCI.0679-25.2025
+Raio, C. M., Lu, B. B., Grubb, M., Shields, G. S., Slavich, G. M., & Glimcher, P. (2022). Cumulative lifetime stressor exposure assessed by the STRAIN predicts economic ambiguity aversion. Nature Communications, 13, 1686. https://doi.org/10.1038/s41467-022-28530-2
+Levy, I., Snell, J., Nelson, A. J., Rustichini, A., & Glimcher, P. W. (2010). Neural representation of subjective value under risk and ambiguity. Journal of Neurophysiology, 103(2), 1036-1047. https://doi.org/10.1152/jn.00853.2009
+Ellsberg, D. (1961). Risk, ambiguity, and the Savage axioms. The Quarterly Journal of Economics, 75(4), 643-669. https://doi.org/10.2307/1884324

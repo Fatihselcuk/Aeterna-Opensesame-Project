@@ -1,0 +1,4 @@
+Georges, C., Hoffmann, D., & Schiltz, C. (2018). Implicit and explicit number-space associations differentially relate to interference control in young adults with ADHD. Frontiers in Psychology, 9, 775. https://doi.org/10.3389/fpsyg.2018.00775
+Dehaene, S., Bossini, S., & Giraux, P. (1993). The mental representation of parity and number magnitude. Journal of Experimental Psychology: General, 122(3), 371-396. https://doi.org/10.1037/0096-3445.122.3.371
+Fias, W., Brysbaert, M., Geypens, F., & d'Ydewalle, G. (1996). The importance of magnitude information in numerical processing: Evidence from the SNARC effect. Mathematical Cognition, 2(1), 95-110. https://doi.org/10.1080/135467996387552
+Nuerk, H.-C., Iversen, W., & Willmes, K. (2004). Notational modulation of the SNARC and the MARC (linguistic markedness of response codes) effect. Quarterly Journal of Experimental Psychology Section A, 57(5), 835-863. https://doi.org/10.1080/02724980343000512

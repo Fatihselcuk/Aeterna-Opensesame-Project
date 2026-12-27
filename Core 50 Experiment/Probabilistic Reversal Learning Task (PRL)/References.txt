@@ -1,0 +1,2 @@
+Waltmann, M., Schlagenhauf, F., & Deserno, L. (2022). Sufficient reliability of the behavioral and computational readouts of a probabilistic reversal learning task. Behavior Research Methods, 54(6), 2993-3014. https://doi.org/10.3758/s13428-021-01739-7
+Cools, R., Clark, L., Owen, A. M., & Robbins, T. W. (2002). Defining the neural mechanisms of probabilistic reversal learning using event-related functional magnetic resonance imaging. The Journal of Neuroscience, 22(11), 4563-4567. https://doi.org/10.1523/JNEUROSCI.22-11-04563.2002

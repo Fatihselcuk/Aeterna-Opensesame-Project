@@ -1,0 +1,12 @@
+Material of this English version:
+Buchanan, E. M., et al. (2026). Measuring the semantic priming effect across many languages. Nature Human Behaviour, 10(1), 182-201. https://doi.org/10.1038/s41562-025-02254-x
+SPAML materials: https://github.com/SemanticPriming/SPAML, archived at https://doi.org/10.5281/zenodo.10888833 (licence CC BY 4.0; repository licence MIT, Copyright 2019 Dr. Erin M. Buchanan). The word pairs, their cosine similarity and the nonwords were selected from these materials without changes.
+
+References of the original version:
+Akırmak, Ü., & Orhon, M. A. (2018). Türkçe kelimelerin serbest çağrışım normları üzerine güvenirlik ve geçerlik çalışması [A study on the reliability and validity of the Turkish free association norms]. Türk Psikoloji Dergisi, 33(81), 62–78. (DOI could not be verified)
+Collins, A. M., & Loftus, E. F. (1975). A spreading-activation theory of semantic processing. Psychological Review, 82(6), 407–428. https://doi.org/10.1037/0033-295X.82.6.407
+Hutchison, K. A., Balota, D. A., Neely, J. H., Cortese, M. J., Cohen-Shikora, E. R., Tse, C.-S., Yap, M. J., Bengson, J. J., Niemeyer, D., & Buchanan, E. (2013). The semantic priming project. Behavior Research Methods, 45(4), 1099–1114. https://doi.org/10.3758/s13428-012-0304-z
+Kapucu, A., Kılıç, A., Özkılıç, Y., & Sarıbaz, B. (2021). Turkish emotional word norms for arousal, valence, and discrete emotion categories. Psychological Reports, 124(1), 188–209. https://doi.org/10.1177/0033294118814722
+Meyer, D. E., & Schvaneveldt, R. W. (1971). Facilitation in recognizing pairs of words: Evidence of a dependence between retrieval operations. Journal of Experimental Psychology, 90(2), 227–234. https://doi.org/10.1037/h0031564
+Neely, J. H. (1977). Semantic priming and retrieval from lexical memory: Roles of inhibitionless spreading activation and limited-capacity attention. Journal of Experimental Psychology: General, 106(3), 226–254. https://doi.org/10.1037/0096-3445.106.3.226
+Tekcan, A. İ., & Göz, İ. (2005). Türkçe kelime normları [Turkish word norms]. Boğaziçi Üniversitesi Yayınevi. (Book; reference taken from the reference list of Akırmak & Orhon, 2018; no DOI)
