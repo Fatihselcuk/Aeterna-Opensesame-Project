@@ -306,7 +306,11 @@ Many experiments have more variables of their own. The documentation describes t
 
 Please cite this library and the articles in the `References.txt` of the experiment that you use:
 
-> Selçuk, F. (2026). *Aeterna OpenSesame Project: 100 experiments for OpenSesame* [Computer software]. https://github.com/Fatihselcuk/Aeterna-Opensesame-Project
+> Selçuk, F. (2026). *Aeterna OpenSesame Project: 100 experiments for OpenSesame* [Collection of experiments]. GitHub. https://github.com/Fatihselcuk/Aeterna-Opensesame-Project
+
+If you use one experiment, you can cite it by name, for example:
+
+> Selçuk, F. (2026). Stroop Task (STR) [OpenSesame experiment]. In *Aeterna OpenSesame Project: 100 experiments for OpenSesame*. GitHub. https://github.com/Fatihselcuk/Aeterna-Opensesame-Project
 
 Please also cite OpenSesame:
 
